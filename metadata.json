@@ -1,0 +1,6 @@
+{
+  "name": "Amberhex",
+  "description": "Amberhex seals unknown files in glass and shows you what they try to do.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

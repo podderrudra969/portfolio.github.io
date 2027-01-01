@@ -1,0 +1,3501 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Amberhex</title>
+  <meta name="description" content="Amberhex seals unknown files in glass and shows you what they try to do." />
+  <meta property="og:title" content="Amberhex" />
+  <meta property="og:description" content="Amberhex seals unknown files in glass and shows you what they try to do." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400&family=Inter+Tight:wght@400&display=block" />
+  <style>
+    @font-face {
+      font-family: "Strata Display";
+      font-weight: 500;
+      font-display: block;
+      src: url(data:font/woff2;base64,d09GMk9UVE8AAAY8AAoAAAAAEdgAAAXvAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAADZdoBmAARAE2AiQDdD9sdGFnEgQGBYcTByAbJBEjERaMZrK/OrANUevQ17AxZ9lKHGSiGBj4iD8uXhnK8i7XlrHMETfUz3vEnBqdmKjneOQsywWhuvzuq3tmnrSGTkQOwpfh5CpztUTRbe4+Tz3QIEojiAJJMCryCJfn7e+xP22P1oILSBe1tMJrFUj+5O3RuhapTAon8I2juaWFmPYTR+wMlx9SCq3S6HYfBfft1+qcS6hb+mASw/H3D2Je8VBOFZVE1dDUK+lCRjudxOtkQilo5Cah4nqvqI6degiChICIttVBj3wR/bhIuPqS/JnzxVwezPXJ3F6k4737LuQKAFdNrgCospCfC3TvrS4PjHqviPiU1LT0DFGSFVXTDdOyHdfzgzCKk7QedR6GiLBITlRnRR03N6jJlXFLJjR3yvKirHb/vyEUbev/QQAJzsCZOAtn4xyci/NwPi7AhbgIF+MSXIrLcDmuwJW4ClfjGlyL63A9bsCNuAlcCSBIoIICHIrbhQxhtLBF3CTeFd9JXaVd0lWFSpGg9FbuUrVSH1Y/1bTTzNFc0lq0Fdrx2gXa9ezzmz59s2+fVGY6GtFNaG22sGcTeboggrCuPKmzANIGfi6Ru2pBl9aEBAkiG/T2p70rfCbI/wpB/yqK0gZRg+3axinfRkszMeKTxkyLelErKtK0jJtRL0K9H/TuWzGjETMjEhHziKf0CZ6+gimMQObQh07aK9af8dSGGiHeKwnR1sDvmobJoyg3DdP1wVm4qEc/fsVTGUEuMCqfQrKaGtrroU8UfMocnW919PEq7EAfwIT+GR2syJXhSjoG9KUAI5g2rpAFtyuw/FF8MROzjLb5qWG7Fmr6NpB6Ypd2ezpt7dJOavla7Li4Y1k416D57L5lmJXTy1I9U0eYuZTcrGP1N0BeGWvlh9Np22cPclqNVK64ewKIs8z6Q1x/OJMmekdYtjrSzba5ABJ8obPOli50vQg5dpRKLx1vlVtOQEgsSOtFX+swt6HIuS131T2SBOTY3QzsmvSHtmDeRYODduyA8FX12anThm/eOrwwaO23evlmIbynIILQBLxv+zGyhe2nx/A39Ka+EC3Q9hj/FXKAP0fR4j2PtuzzfrPjkdgDvtlH8PnHHR8z7g4QFKWiXV2EilHQ9+erLUHYB1Ed1yTczN+PZC/IJU839m/0lgCbYBcQT7IRc4LKa/s/eM87N0U3Ol4FA2SDYIRinI4/19NHWc4oLi30vyx52DL71UfTY7uquv0WIDzSl4KiJ6OD4ioYnQd/RXIX2XSY07R+qq4wTjYCBskHJCDcz1W9sM0EJPmgIqkfzICZdXMYwkLZclgrW78A1DdGlMW6SSsGaNvzbST3qPQYUDSRmGux1sZ8JmLMZHabfbV1dmqAhndTu9r6q+Ni8Tl7d6me252ExcZeZRFbRauRED9V0piquk3ERd590IvgsVolj99qPCO+Ui5HbRwWsk8R3tErOk4tckgD7WAzc9fekSyLE26JCI4jqCyQVRoDMTpaoOV9pUtgyQTaF237323u4w/qjruHZNLRXCC7nIXIaszHfYRrQC3MZSxDyA40Rn7SgaprD9v4tZRLVPRp/g4aQexI/A0IZ78AZmza8XdrGgGm+ZGk4UYC0DSgOQEIH//HDXid9Hjw+MAiwt9OT5IAQEtNIPAQpkKVAPAQKlOUNL/I15zIccUT8FvmvdI+28z8UVPxPQDvmpc2mxObH/SE/gCIBJOkivDIzvEVXLsBwgUS1kUynDqtLDLfXnf/uAlvCpKBNs8zE/YDqoBcAUR3dwgkAAAC/YEhF8AERi5MFGUBk4QIYgp2RjOlAHXBKrpgNbAGa7EO67EBG4PNMsosTjrWGEyGjM4ygcptJnIsM5PYecQUdKVgSjZ+BKvogtXAGqzFOqzHBmwMNssos4wMOGnchJsEDgIHgYPAQeAgcIggYDXWYC3WYT02ICOBg5COai8Po5cRyLH3dHMy+oustt6j6B8vRQkd7+ksmfVn9bR3dQEihInkIYkHLy8qBLyuO3DTdK5wWIVHkkdv9agpAAAA) format("woff2");
+    }
+
+    :root {
+      --ember: #ee8b52;
+      --ink: #ffffff;
+      --muted: rgba(255, 255, 255, 0.42);
+      --btn-ink: #150b07;
+      --btn-bg: #ffffff;
+      --btn-hover: #ffe3d0;
+      --header-line: rgba(255, 255, 255, 0.07);
+      --bar-quiet: rgba(112, 62, 38, 0.30);
+      --dot-quiet-stat: rgba(255, 190, 150, 0.085);
+      --dot-quiet-lab: rgba(238, 139, 82, 0.26);
+      --bg: #2a140d;
+      --u: 1px;
+      --m: 20px;
+      --pu: 1px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Inter Tight", sans-serif;
+      font-synthesis: none;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      scrollbar-width: none;
+      overflow-x: hidden;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    html::-webkit-scrollbar,
+    body::-webkit-scrollbar {
+      display: none;
+      width: 0;
+      height: 0;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      min-height: 100lvh;
+      overflow-x: hidden;
+      position: relative;
+      scrollbar-width: none;
+    }
+
+    body.no-webgl {
+      background: #8a4a30;
+    }
+
+    body.no-webgl .panel,
+    body.no-webgl .lab-card {
+      background: rgba(40, 18, 10, 0.82);
+    }
+
+    body.no-webgl .lab-label {
+      background: rgba(40, 18, 10, 0.82);
+    }
+
+    a, button {
+      font: inherit;
+      color: inherit;
+      text-decoration: none;
+      background: none;
+      border: 0;
+      cursor: pointer;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid #ffffff;
+      outline-offset: 3px;
+    }
+
+    .font-display {
+      font-family: "Strata Display", sans-serif;
+      font-weight: 500;
+    }
+
+    .font-mono {
+      font-family: "Geist Mono", monospace;
+      font-weight: 400;
+    }
+
+    .font-body {
+      font-family: "Inter Tight", sans-serif;
+      font-weight: 400;
+    }
+
+    /* Fixed WebGL 2 stage */
+    #stage {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100lvh;
+      display: block;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    /* Soft top gradient shade for flow layout */
+    .flow-shade {
+      position: fixed;
+      left: 0;
+      right: 0;
+      top: 0;
+      height: 46lvh;
+      z-index: 1;
+      pointer-events: none;
+      opacity: 0;
+      background: linear-gradient(
+        to bottom,
+        rgba(28, 11, 6, 0.62) 0%,
+        rgba(28, 11, 6, 0.34) 55%,
+        rgba(28, 11, 6, 0) 100%
+      );
+    }
+
+    body.mode-flow .flow-shade {
+      opacity: 1;
+    }
+
+    /* Intro state: keep animated elements hidden until assets + shaders + fonts are ready */
+    body.intro .site-header,
+    body.intro .hero-label,
+    body.intro .hero-headline .ln-in,
+    body.intro .hero-copy .cp-ln,
+    body.intro .hero-cta,
+    body.intro .panel,
+    body.intro .panel-title-in,
+    body.intro .panel-stats,
+    body.intro .panel-rule-seg,
+    body.intro .bar,
+    body.intro .dot-row,
+    body.intro .customer-line,
+    body.intro .logo-strip,
+    body.intro .lab {
+      opacity: 0;
+    }
+
+    /* Header */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 5;
+      border-bottom: 1px solid var(--header-line);
+      font-family: "Geist Mono", monospace;
+      font-weight: 400;
+      line-height: 1;
+      will-change: transform, opacity;
+    }
+
+    .header-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .brand svg {
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .brand-word {
+      font-family: "Strata Display", sans-serif;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      color: var(--ink);
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      list-style: none;
+    }
+
+    .nav-links a,
+    .header-account {
+      white-space: nowrap;
+      flex-shrink: 0;
+      color: var(--ink);
+      transition: color 0.2s ease;
+      line-height: 1;
+    }
+
+    .nav-links a:hover,
+    .header-account:hover {
+      color: var(--ember);
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .btn-header {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--btn-bg);
+      color: var(--btn-ink);
+      border-radius: 2px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      line-height: 1;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-header:hover {
+      background: var(--btn-hover);
+    }
+
+    /* Mobile hamburger button */
+    .menu-toggle {
+      display: none;
+      width: 44px;
+      height: 44px;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      flex-shrink: 0;
+      margin-right: -10px;
+    }
+
+    .menu-toggle span {
+      position: absolute;
+      left: 11px;
+      width: 22px;
+      height: 1.5px;
+      background: #ffffff;
+      transition: transform 0.3s ease, opacity 0.3s ease;
+      transform-origin: center;
+    }
+
+    .menu-toggle span:first-child {
+      transform: translateY(-4px);
+    }
+
+    .menu-toggle span:last-child {
+      transform: translateY(4px);
+    }
+
+    .site-header.menu-open .menu-toggle span:first-child {
+      transform: rotate(45deg);
+    }
+
+    .site-header.menu-open .menu-toggle span:last-child {
+      transform: rotate(-45deg);
+    }
+
+    .mobile-menu {
+      position: fixed;
+      top: 64px;
+      left: 0;
+      right: 0;
+      z-index: 5;
+      background: rgba(38, 17, 10, 0.97);
+      padding: 0 var(--m) 10px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+      display: none;
+    }
+
+    body.mode-flow .mobile-menu {
+      display: block;
+    }
+
+    .mobile-menu.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .mobile-menu a {
+      display: block;
+      font-family: "Geist Mono", monospace;
+      font-size: 15px;
+      line-height: 1.2;
+      padding: 17px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      transition: color 0.2s ease;
+    }
+
+    .mobile-menu a:last-child {
+      border-bottom: 0;
+    }
+
+    .mobile-menu a:hover {
+      color: var(--ember);
+    }
+
+    /* Main and sections */
+    main {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+    }
+
+    .hero-label {
+      font-family: "Geist Mono", monospace;
+      font-weight: 400;
+      color: var(--ember);
+      line-height: 1.15;
+      letter-spacing: 0.01em;
+    }
+
+    .hero-headline,
+    .lab-headline {
+      font-family: "Strata Display", sans-serif;
+      font-weight: 500;
+      text-transform: uppercase;
+      color: var(--ink);
+      letter-spacing: 0;
+    }
+
+    .hero-headline .ln,
+    .lab-headline .ln {
+      display: block;
+    }
+
+    .hero-headline .ln-in,
+    .lab-headline .ln-in {
+      display: block;
+      will-change: transform, opacity;
+    }
+
+    .hero-copy {
+      font-family: "Inter Tight", sans-serif;
+      font-weight: 400;
+      letter-spacing: -0.012em;
+      color: var(--ink);
+    }
+
+    .hero-copy .cp-ln {
+      display: block;
+      will-change: opacity;
+    }
+
+    /* Primary white CTA button */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--btn-bg);
+      color: var(--btn-ink);
+      border-radius: 2px;
+      font-family: "Geist Mono", monospace;
+      font-weight: 400;
+      line-height: 1;
+      white-space: nowrap;
+      transition: background-color 0.2s ease;
+      transform-origin: center center;
+      will-change: transform, opacity;
+    }
+
+    .btn-primary:hover {
+      background: var(--btn-hover);
+    }
+
+    .btn-primary-label {
+      display: inline-block;
+    }
+
+    .btn-primary svg {
+      display: block;
+      flex-shrink: 0;
+      transition: transform 0.25s ease;
+    }
+
+    .btn-primary:hover svg {
+      transform: translateX(4px);
+    }
+
+    .customer-line {
+      font-family: "Geist Mono", monospace;
+      font-weight: 400;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+
+    /* Logo strip */
+    .logo-strip {
+      overflow: hidden;
+      mask-image: linear-gradient(90deg, transparent 0%, #000 12%, #000 88%, transparent 100%);
+      -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 12%, #000 88%, transparent 100%);
+      display: flex;
+      align-items: center;
+    }
+
+    .logo-track {
+      display: flex;
+      align-items: center;
+      white-space: nowrap;
+      will-change: transform;
+      opacity: 0.44;
+    }
+
+    .logo-item {
+      display: inline-block;
+      color: #ffffff;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .logo-norvane,
+    .logo-pellimont {
+      font-family: "Inter Tight", sans-serif;
+      font-size: 1em;
+      letter-spacing: -0.03em;
+    }
+
+    .logo-haldt,
+    .logo-quaye {
+      font-family: "Inter Tight", sans-serif;
+      font-size: 0.96em;
+      letter-spacing: 0.2em;
+    }
+
+    .logo-tidewell {
+      font-family: "Geist Mono", monospace;
+      font-size: 0.84em;
+      letter-spacing: -0.04em;
+    }
+
+    .logo-oskra {
+      font-family: "Strata Display", sans-serif;
+      font-weight: 500;
+      font-size: 0.92em;
+      letter-spacing: 0.06em;
+    }
+
+    /* Stat panels */
+    .panel {
+      position: relative;
+      border-radius: 3px;
+      overflow: hidden;
+      will-change: transform, opacity;
+      transform-origin: center center;
+    }
+
+    .panel-title-clip {
+      overflow: hidden;
+    }
+
+    .panel-title-in {
+      display: block;
+      font-family: "Geist Mono", monospace;
+      font-weight: 400;
+      line-height: 1.1;
+      color: #ffffff;
+      will-change: transform, opacity;
+    }
+
+    .panel-stats {
+      position: absolute;
+      display: grid;
+      grid-template-columns: 49.7% 50.3%;
+      font-family: "Inter Tight", sans-serif;
+      font-weight: 400;
+      font-variant-numeric: tabular-nums;
+      will-change: opacity;
+    }
+
+    .stat-name {
+      color: var(--muted);
+      display: block;
+    }
+
+    .stat-val {
+      color: #ffffff;
+      display: block;
+    }
+
+    .panel-rule {
+      position: absolute;
+      height: 1px;
+      background: rgba(255, 255, 255, 0.09);
+    }
+
+    .panel-rule-seg {
+      position: absolute;
+      top: -0.5px;
+      height: 2px;
+      background: var(--ember);
+      transform-origin: left center;
+      will-change: transform, opacity;
+    }
+
+    .panel-bars {
+      position: absolute;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+
+    .bar {
+      position: relative;
+      width: 14.3%;
+      background: var(--bar-quiet);
+      transform-origin: bottom center;
+      will-change: transform, opacity;
+    }
+
+    .bar::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: var(--bar-cap, 3px);
+      background: var(--ember);
+    }
+
+    .bar.bar-active {
+      background: var(--ember);
+    }
+
+    .dot-matrix {
+      position: absolute;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .dot-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      will-change: opacity;
+    }
+
+    .dot-cell {
+      border-radius: 50%;
+      background: var(--dot-quiet-stat);
+      flex-shrink: 0;
+    }
+
+    .dot-cell.on {
+      background: var(--ember);
+    }
+
+    /* Lab section */
+    .lab-label {
+      font-family: "Geist Mono", monospace;
+      font-weight: 400;
+      color: var(--ember);
+      line-height: 1.15;
+      border-radius: 2px;
+      will-change: opacity;
+    }
+
+    .lab-card {
+      position: relative;
+      border-radius: 3px;
+      overflow: hidden;
+      will-change: transform, opacity;
+      transform-origin: center center;
+    }
+
+    .lab-card-title {
+      font-family: "Geist Mono", monospace;
+      font-weight: 400;
+      color: #ffffff;
+      line-height: 1.15;
+    }
+
+    .lab-card-copy {
+      font-family: "Inter Tight", sans-serif;
+      font-weight: 400;
+      color: #ffffff;
+      line-height: 1.28;
+      letter-spacing: -0.012em;
+    }
+
+    .lab-card-svg {
+      position: absolute;
+      display: block;
+      overflow: visible;
+    }
+
+    /* Cube slots (flow mode only) */
+    .cube-slot {
+      display: none;
+    }
+
+    /* Custom slim scrollbar (pointer: fine only) */
+    .scrollbar {
+      position: fixed;
+      top: 4px;
+      bottom: 4px;
+      right: 3px;
+      width: 11px;
+      z-index: 6;
+      display: none;
+      cursor: pointer;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .scrollbar.visible {
+        display: block;
+      }
+    }
+
+    .scrollbar-thumb {
+      position: absolute;
+      right: 0;
+      width: 5px;
+      min-height: 44px;
+      border-radius: 99px;
+      background: rgba(255, 255, 255, 0.34);
+      transition: background-color 0.2s ease;
+    }
+
+    .scrollbar:hover .scrollbar-thumb,
+    .scrollbar.dragging .scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.72);
+    }
+
+    /* =====================================================================
+       WIDE STAGE MODE (width >= 1000, height >= 600, aspect >= 1.2)
+       ===================================================================== */
+    body.mode-wide main {
+      height: 330vh;
+    }
+
+    body.mode-wide .hero,
+    body.mode-wide .lab {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 2;
+      will-change: transform, opacity;
+    }
+
+    body.mode-wide .hero a,
+    body.mode-wide .hero button,
+    body.mode-wide .lab a,
+    body.mode-wide .lab button {
+      pointer-events: auto;
+    }
+
+    body.mode-wide .site-header {
+      height: calc(78 * var(--u));
+      font-size: max(11px, calc(12.3 * var(--u)));
+    }
+
+    body.mode-wide .brand {
+      position: absolute;
+      left: calc(36 * var(--u));
+      gap: calc(7 * var(--u));
+    }
+
+    body.mode-wide .brand svg {
+      width: calc(26 * var(--u));
+      height: calc(22 * var(--u));
+    }
+
+    body.mode-wide .brand-word {
+      font-size: max(11px, calc(18.5 * var(--u)));
+    }
+
+    body.mode-wide .nav-links {
+      position: absolute;
+      left: calc(50% - 252 * var(--u));
+      gap: calc(43 * var(--u));
+    }
+
+    body.mode-wide .header-right {
+      position: absolute;
+      right: calc(34 * var(--u));
+      gap: calc(27 * var(--u));
+    }
+
+    body.mode-wide .btn-header {
+      height: max(30px, calc(41 * var(--u)));
+      padding: 0 calc(22 * var(--u));
+      font-size: max(11px, calc(12.3 * var(--u)));
+    }
+
+    /* Wide Hero */
+    body.mode-wide .hero-label {
+      position: absolute;
+      left: calc(43 * var(--u));
+      top: calc(146 * var(--u));
+      font-size: max(11px, calc(13 * var(--u)));
+    }
+
+    body.mode-wide .hero-headline {
+      position: absolute;
+      left: calc(34 * var(--u));
+      top: calc(207.3 * var(--u));
+      font-size: calc(107.5 * var(--u));
+      line-height: calc(86.7 * var(--u));
+    }
+
+    body.mode-wide .hero-copy {
+      position: absolute;
+      left: calc(43 * var(--u));
+      bottom: calc(190 * var(--u));
+      font-size: max(12px, calc(17.3 * var(--u)));
+      line-height: 1.24;
+    }
+
+    body.mode-wide .hero-cta {
+      position: absolute;
+      left: calc(43 * var(--u));
+      bottom: calc(110 * var(--u));
+      width: calc(151 * var(--u));
+      height: calc(54 * var(--u));
+      min-height: 40px;
+      padding: 0 calc(20 * var(--u));
+      font-size: max(11px, calc(12.5 * var(--u)));
+    }
+
+    body.mode-wide .hero-cta svg,
+    body.mode-wide .lab-cta svg {
+      width: calc(13 * var(--u));
+      height: calc(9.75 * var(--u));
+    }
+
+    body.mode-wide .customer-line {
+      position: absolute;
+      left: calc(46 * var(--u));
+      bottom: calc(37 * var(--u));
+      font-size: max(11px, calc(13 * var(--u)));
+    }
+
+    body.mode-wide .logo-strip {
+      position: absolute;
+      right: calc(34 * var(--u));
+      bottom: calc(32 * var(--u));
+      width: calc(432 * var(--u));
+      height: calc(30 * var(--u));
+    }
+
+    body.mode-wide .logo-track {
+      font-size: calc(23 * var(--u));
+      gap: calc(40 * var(--u));
+    }
+
+    body.mode-wide .hero-panels {
+      position: absolute;
+      right: calc(40 * var(--u));
+      top: calc(134 * var(--u));
+      display: flex;
+      flex-direction: column;
+      gap: calc(17 * var(--u));
+    }
+
+    body.mode-wide .panel {
+      width: calc(428 * var(--u));
+      height: calc(356 * var(--u));
+      --pu: var(--u);
+      --bar-cap: calc(3 * var(--u));
+    }
+
+    body.mode-wide .panel-1 {
+      padding: calc(25 * var(--pu)) calc(21 * var(--pu)) 0;
+    }
+
+    body.mode-wide .panel-2 {
+      padding: calc(33 * var(--pu)) calc(21 * var(--pu)) 0;
+    }
+
+    body.mode-wide .panel-title-in {
+      font-size: max(11px, calc(13.75 * var(--pu)));
+      margin-left: calc(2.5 * var(--pu));
+    }
+
+    body.mode-wide .panel-1 .panel-stats {
+      left: calc(27.5 * var(--pu));
+      right: calc(21 * var(--pu));
+      top: calc(86 * var(--pu));
+      font-size: max(12px, calc(15.6 * var(--pu)));
+    }
+
+    body.mode-wide .panel-2 .panel-stats {
+      left: calc(23.5 * var(--pu));
+      right: calc(21 * var(--pu));
+      top: calc(96 * var(--pu));
+      font-size: max(12px, calc(15.6 * var(--pu)));
+    }
+
+    body.mode-wide .stat-name {
+      line-height: calc(21 * var(--pu));
+    }
+
+    body.mode-wide .stat-val {
+      line-height: calc(22 * var(--pu));
+    }
+
+    body.mode-wide .panel-rule {
+      left: calc(21 * var(--pu));
+      right: calc(21 * var(--pu));
+      top: calc(25 * var(--pu) + max(11px, calc(13.75 * var(--pu))) * 1.1 + 107 * var(--pu));
+    }
+
+    body.mode-wide .panel-bars {
+      left: calc(21 * var(--pu));
+      right: calc(23 * var(--pu));
+      bottom: calc(22 * var(--pu));
+      height: calc(143 * var(--pu));
+    }
+
+    body.mode-wide .dot-matrix {
+      left: calc(24 * var(--pu));
+      right: calc(26 * var(--pu));
+      top: calc(163 * var(--pu));
+      height: calc(7 * 11.5 * var(--pu) + 6 * 15.5 * var(--pu));
+    }
+
+    body.mode-wide .dot-cell {
+      width: calc(11.5 * var(--pu));
+      height: calc(11.5 * var(--pu));
+    }
+
+    /* Wide Lab */
+    body.mode-wide .lab-label {
+      position: absolute;
+      left: calc(39 * var(--u));
+      top: calc(97 * var(--u));
+      padding: calc(10 * var(--u)) calc(9 * var(--u)) calc(11 * var(--u));
+      font-size: max(11px, calc(13 * var(--u)));
+    }
+
+    body.mode-wide .lab-headline {
+      position: absolute;
+      left: calc(34 * var(--u));
+      top: calc(155 * var(--u));
+      font-size: calc(108.5 * var(--u));
+      line-height: calc(96.7 * var(--u));
+    }
+
+    body.mode-wide .lab-cards {
+      position: absolute;
+      left: calc(48 * var(--u));
+      right: calc(34 * var(--u));
+      top: calc(396 * var(--u));
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: calc(25 * var(--u));
+    }
+
+    body.mode-wide .lab-card {
+      height: calc(334 * var(--u));
+      padding: calc(27 * var(--u)) calc(22 * var(--u));
+    }
+
+    body.mode-wide .lab-card-title {
+      font-size: max(11px, calc(17.3 * var(--u)));
+      margin-left: calc(3 * var(--u));
+    }
+
+    body.mode-wide .lab-card-copy {
+      position: absolute;
+      left: calc(26 * var(--u));
+      right: calc(22 * var(--u));
+      top: calc(27 * var(--u) + max(11px, calc(17.3 * var(--u))) * 1.15 + 23 * var(--u));
+      font-size: max(12px, calc(17 * var(--u)));
+    }
+
+    body.mode-wide .lab-card-svg {
+      top: calc(117 * var(--u));
+      width: calc(300 * var(--u));
+      height: calc(150 * var(--u));
+    }
+
+    body.mode-wide .lab-card-1 .lab-card-svg {
+      left: calc(50% - 151 * var(--u));
+    }
+
+    body.mode-wide .lab-card-2 .lab-card-svg {
+      left: calc(50% - 162.5 * var(--u));
+    }
+
+    body.mode-wide .lab-card-3 .lab-card-svg {
+      left: calc(50% - 153 * var(--u));
+    }
+
+    body.mode-wide .lab-cta {
+      position: absolute;
+      left: calc(53 * var(--u));
+      top: calc(855 * var(--u));
+      width: calc(151 * var(--u));
+      height: calc(54 * var(--u));
+      min-height: 40px;
+      padding: 0 calc(20 * var(--u));
+      font-size: max(11px, calc(12.5 * var(--u)));
+    }
+
+    /* =====================================================================
+       FLOW LAYOUT (phones, upright tablets, short screens)
+       ===================================================================== */
+    body.mode-flow .site-header {
+      height: 64px;
+      border-bottom-color: rgba(255, 255, 255, 0.07);
+      transition: background-color 0.25s ease;
+    }
+
+    body.mode-flow .site-header.scrolled,
+    body.mode-flow .site-header.menu-open {
+      background: rgba(38, 17, 10, 0.92);
+    }
+
+    body.mode-flow .header-inner {
+      justify-content: space-between;
+      padding: 0 var(--m);
+    }
+
+    body.mode-flow .brand {
+      gap: 7px;
+    }
+
+    body.mode-flow .brand svg {
+      width: 26px;
+      height: 22px;
+    }
+
+    body.mode-flow .brand-word {
+      font-size: 20px;
+    }
+
+    body.mode-flow .nav-links,
+    body.mode-flow .header-right {
+      display: none;
+    }
+
+    body.mode-flow .menu-toggle {
+      display: inline-flex;
+    }
+
+    body.mode-flow .hero,
+    body.mode-flow .lab {
+      position: relative;
+      padding: 0 var(--m);
+    }
+
+    body.mode-flow .hero {
+      padding-top: 96px;
+    }
+
+    body.mode-flow .hero-label {
+      font-size: clamp(11px, calc(var(--c) / 29), 14px);
+      margin-bottom: 18px;
+    }
+
+    body.mode-flow .hero-headline {
+      font-size: min(calc(var(--c) / 4.66), 132px, max(16lvh, 62px));
+      line-height: 0.81;
+    }
+
+    body.mode-flow .cube-slot {
+      display: block;
+      width: 100%;
+      height: clamp(250px, min(46lvh, calc(var(--c) * 1.05)), 480px);
+    }
+
+    body.mode-flow .hero-copy {
+      font-size: 17px;
+      line-height: 1.35;
+      padding: 16px 18px;
+      margin: 0 -2px 20px;
+      background: rgba(24, 10, 5, 0.34);
+      border-radius: 3px;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      max-width: 560px;
+    }
+
+    body.mode-flow .hero-copy .br-wide,
+    body.mode-flow .lab-card-copy .br-wide {
+      display: none;
+    }
+
+    body.mode-flow .hero-copy .cp-ln {
+      display: inline;
+    }
+
+    body.mode-flow .hero-copy .cp-ln::after {
+      content: " ";
+    }
+
+    body.mode-flow .hero-copy .cp-ln:last-child::after {
+      content: "";
+    }
+
+    body.mode-flow .hero-cta,
+    body.mode-flow .lab-cta {
+      width: 156px;
+      height: 54px;
+      padding: 0 20px;
+      font-size: 12.5px;
+    }
+
+    body.mode-flow .hero-cta svg,
+    body.mode-flow .lab-cta svg {
+      width: 13px;
+      height: 10px;
+    }
+
+    body.mode-flow .hero-panels {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-top: 28px;
+    }
+
+    body.mode-flow .hero-panels.cols-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    body.mode-flow .panel {
+      width: 100%;
+      height: calc(356 * var(--pu));
+      min-height: 260px;
+      background: rgba(10, 4, 2, 0.38);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      --bar-cap: max(2px, calc(3 * var(--pu)));
+    }
+
+    body.mode-flow .panel-1 {
+      padding: max(18px, calc(25 * var(--pu))) max(16px, calc(21 * var(--pu))) 0;
+    }
+
+    body.mode-flow .panel-2 {
+      padding: max(20px, calc(33 * var(--pu))) max(16px, calc(21 * var(--pu))) 0;
+    }
+
+    body.mode-flow .panel-title-in {
+      font-size: max(11px, calc(13.75 * var(--pu)));
+    }
+
+    body.mode-flow .panel-1 .panel-stats {
+      left: max(16px, calc(27.5 * var(--pu)));
+      right: max(16px, calc(21 * var(--pu)));
+      top: max(56px, calc(86 * var(--pu)));
+      font-size: max(12px, calc(15.6 * var(--pu)));
+    }
+
+    body.mode-flow .panel-2 .panel-stats {
+      left: max(16px, calc(23.5 * var(--pu)));
+      right: max(16px, calc(21 * var(--pu)));
+      top: max(60px, calc(96 * var(--pu)));
+      font-size: max(12px, calc(15.6 * var(--pu)));
+    }
+
+    body.mode-flow .stat-name,
+    body.mode-flow .stat-val {
+      line-height: 1.32;
+    }
+
+    body.mode-flow .panel-rule {
+      left: max(16px, calc(21 * var(--pu)));
+      right: max(16px, calc(21 * var(--pu)));
+      top: max(108px, calc(147 * var(--pu)));
+    }
+
+    body.mode-flow .panel-bars {
+      left: max(16px, calc(21 * var(--pu)));
+      right: max(16px, calc(23 * var(--pu)));
+      bottom: max(16px, calc(22 * var(--pu)));
+      height: calc(143 * var(--pu));
+      min-height: 98px;
+    }
+
+    body.mode-flow .dot-matrix {
+      left: max(16px, calc(24 * var(--pu)));
+      right: max(16px, calc(26 * var(--pu)));
+      top: max(114px, calc(163 * var(--pu)));
+      bottom: max(16px, calc(19.5 * var(--pu)));
+    }
+
+    body.mode-flow .dot-cell {
+      width: clamp(7px, calc(11.5 * var(--pu)), 13px);
+      height: clamp(7px, calc(11.5 * var(--pu)), 13px);
+    }
+
+    body.mode-flow .customer-line {
+      font-size: 12px;
+      margin-top: 28px;
+      margin-bottom: 14px;
+    }
+
+    body.mode-flow .logo-strip {
+      width: 100%;
+      height: 30px;
+    }
+
+    body.mode-flow .logo-track {
+      font-size: 20px;
+      gap: 32px;
+    }
+
+    /* Flow Lab */
+    body.mode-flow .lab {
+      padding-top: 150px;
+      padding-bottom: 56px;
+    }
+
+    body.mode-flow .lab-label {
+      display: inline-block;
+      font-size: clamp(11px, calc(var(--c) / 29), 13px);
+      padding: 10px 10px 11px;
+      background: rgba(24, 10, 5, 0.30);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      margin-bottom: 18px;
+    }
+
+    body.mode-flow .lab-headline {
+      font-size: min(calc(var(--c) / 5.45), 124px, max(15lvh, 58px));
+      line-height: 0.9;
+    }
+
+    body.mode-flow .lab-cards {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    body.mode-flow .lab-cards.cols-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    body.mode-flow .lab-cards.cols-2 .lab-card-3 {
+      grid-column: 1 / -1;
+    }
+
+    body.mode-flow .lab-card {
+      min-height: 316px;
+      padding: 24px 20px 26px;
+      background: rgba(10, 4, 2, 0.38);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    body.mode-flow .lab-card-title {
+      font-size: clamp(14px, 4vw, 17px);
+      margin-bottom: 14px;
+    }
+
+    body.mode-flow .lab-card-svg {
+      position: relative;
+      display: block;
+      width: 100%;
+      max-width: 300px;
+      height: auto;
+      margin: 18px auto 22px;
+      left: auto;
+      top: auto;
+    }
+
+    body.mode-flow .lab-card-copy {
+      font-size: 16px;
+      line-height: 1.32;
+      position: relative;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .site-header,
+      .mobile-menu,
+      .menu-toggle span,
+      .nav-links a,
+      .header-account,
+      .btn-header,
+      .btn-primary,
+      .btn-primary svg,
+      .scrollbar-thumb {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="intro mode-wide">
+  <canvas id="stage" aria-hidden="true"></canvas>
+  <div class="flow-shade" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#hero" class="brand" data-goto="hero" aria-label="Amberhex home">
+        <svg viewBox="0 0 26 22" fill="#ee8b52" aria-hidden="true">
+          <path d="M7 0h12l3 4H4zM3 5.5h9v5H0zM14 5.5h9l3 5H14zM0 12h7.5v4.5H3zM9.5 12H26l-3 4.5H9.5zM4 18h18l-3 4H7z" />
+        </svg>
+        <span class="brand-word">AMBERHEX</span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#hero" data-goto="hero">SPECIMEN</a></li>
+          <li><a href="#lab" data-goto="lab">USE CASES</a></li>
+          <li><a href="#lab" data-goto="lab">FIELD GUIDES</a></li>
+          <li><a href="#lab" data-goto="lab">DEVELOPER</a></li>
+          <li><a href="#hero" data-goto="hero">BILLING</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-right">
+        <a href="#hero" class="header-account" data-goto="hero">ACCOUNT</a>
+        <a href="#lab" class="btn-header" data-goto="lab">SEE IT LIVE</a>
+      </div>
+
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+    <a href="#hero" data-goto="hero">SPECIMEN</a>
+    <a href="#lab" data-goto="lab">USE CASES</a>
+    <a href="#lab" data-goto="lab">FIELD GUIDES</a>
+    <a href="#lab" data-goto="lab">DEVELOPER</a>
+    <a href="#hero" data-goto="hero">BILLING</a>
+  </nav>
+
+  <main id="main">
+    <section id="hero" class="hero" aria-label="Hero">
+      <p class="hero-label" id="hero-label">SUSPECT FILES SEALED AND READ QUICKLY</p>
+
+      <h1 class="hero-headline" id="hero-headline">
+        <span class="ln"><span class="ln-in">LIVE-BUG</span></span>
+        <span class="ln"><span class="ln-in">HAZARD</span></span>
+        <span class="ln"><span class="ln-in">LOCKDOWN</span></span>
+      </h1>
+
+      <div class="cube-slot" id="slot-hero" aria-hidden="true"></div>
+
+      <p class="hero-copy" id="hero-copy">
+        <span class="cp-ln">Amberhex drops each unknown file into a clear block</span>
+        <span class="cp-ln">of glass, watches what it tries, and hands you a firm</span>
+        <span class="cp-ln">answer while the warning is still on screen.</span>
+      </p>
+
+      <a href="#lab" class="btn-primary hero-cta" id="hero-cta" data-goto="lab">
+        <span class="btn-primary-label">SCAN FILES</span>
+        <svg viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+          <path d="M1 6h13M9.5 1.5 14 6l-4.5 4.5" />
+        </svg>
+      </a>
+
+      <div class="hero-panels" id="hero-panels">
+        <div class="panel panel-1" id="panel-1">
+          <div class="panel-title-clip">
+            <span class="panel-title-in">SEALED BEFORE IT CAN SPREAD</span>
+          </div>
+          <div class="panel-stats">
+            <div>
+              <span class="stat-name">Samples Captured</span>
+              <span class="stat-val">2,816</span>
+            </div>
+            <div>
+              <span class="stat-name">Time to Seal</span>
+              <span class="stat-val">&lt; 0.03ms</span>
+            </div>
+          </div>
+          <div class="panel-rule" aria-hidden="true">
+            <span class="panel-rule-seg" id="rule-seg-1" style="left:23.7%;width:23.7%"></span>
+            <span class="panel-rule-seg" id="rule-seg-2" style="left:49.7%;width:45.3%"></span>
+          </div>
+          <div class="panel-bars" id="panel-bars" aria-hidden="true">
+            <span class="bar" style="height:33.5664%"></span>
+            <span class="bar" style="height:67.8322%"></span>
+            <span class="bar" style="height:83.2168%"></span>
+            <span class="bar" style="height:48.9510%"></span>
+            <span class="bar bar-active" style="height:100%"></span>
+            <span class="bar" style="height:33.5664%"></span>
+          </div>
+        </div>
+
+        <div class="panel panel-2" id="panel-2">
+          <div class="panel-title-clip">
+            <span class="panel-title-in">EVERY MACHINE AT A GLANCE</span>
+          </div>
+          <div class="panel-stats">
+            <div>
+              <span class="stat-name">Machines Covered</span>
+              <span class="stat-val">61,370</span>
+            </div>
+            <div>
+              <span class="stat-name">Hours on Watch</span>
+              <span class="stat-val">24/7</span>
+            </div>
+          </div>
+          <div class="dot-matrix" id="dot-matrix" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <p class="customer-line" id="customer-line">ON GUARD EVERY NIGHT INSIDE:</p>
+
+      <div class="logo-strip" id="logo-strip" aria-label="Customers">
+        <div class="logo-track" id="logo-track"></div>
+      </div>
+    </section>
+
+    <section id="lab" class="lab" aria-label="Lab">
+      <p class="lab-label" id="lab-label">SEES THROUGH 98% OF THE TRICKS A BUG WILL PLAY</p>
+
+      <h2 class="lab-headline" id="lab-headline">
+        <span class="ln"><span class="ln-in">ALL-SEEING</span></span>
+        <span class="ln"><span class="ln-in">GLASS</span></span>
+      </h2>
+
+      <div class="cube-slot" id="slot-lab" aria-hidden="true"></div>
+
+      <div class="lab-cards" id="lab-cards">
+        <article class="lab-card lab-card-1" id="lab-card-1">
+          <h3 class="lab-card-title">THE BUG NEVER SEES THE LAB.</h3>
+          <svg class="lab-card-svg" id="lab-svg-1" viewBox="0 0 300 150" aria-hidden="true"></svg>
+          <p class="lab-card-copy">The glass room acts like a normal<br class="br-wide" /> desk, where someone types, reads mail and waits.</p>
+        </article>
+
+        <article class="lab-card lab-card-2" id="lab-card-2">
+          <h3 class="lab-card-title">READS 140 KINDS OF FILES.</h3>
+          <svg class="lab-card-svg" id="lab-svg-2" viewBox="0 0 300 150" aria-hidden="true"></svg>
+          <p class="lab-card-copy">Old spreadsheets, installers, zip folders<br class="br-wide" /> and odd little programs nobody has seen before.</p>
+        </article>
+
+        <article class="lab-card lab-card-3" id="lab-card-3">
+          <h3 class="lab-card-title">EVERY MOVE DRAWN AS ONE PATH.</h3>
+          <svg class="lab-card-svg" id="lab-svg-3" viewBox="0 0 300 150" aria-hidden="true"></svg>
+          <p class="lab-card-copy">Each step is joined to the last, so you can retrace<br class="br-wide" /> the break-in from day one</p>
+        </article>
+      </div>
+
+      <a href="#hero" class="btn-primary lab-cta" id="lab-cta" data-goto="hero">
+        <span class="btn-primary-label">SCAN FILES</span>
+        <svg viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+          <path d="M1 6h13M9.5 1.5 14 6l-4.5 4.5" />
+        </svg>
+      </a>
+    </section>
+  </main>
+
+  <div class="scrollbar" id="scrollbar" aria-hidden="true">
+    <div class="scrollbar-thumb" id="scrollbar-thumb"></div>
+  </div>
+
+  <script type="module">
+    /* =========================================================================
+       AMBERHEX — Raw WebGL 2 Engine & Scroll Choreography
+       ========================================================================= */
+
+    const FRONT_IMG_URL = "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20270101_044107_bb447560-308b-4cac-aaae-ab65de5287b9.png&w=3024&q=85";
+    const BACK_IMG_URL = "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20270101_044107_76a706de-1816-4925-9f22-4b4cc24e9655.png&w=3024&q=85";
+
+    const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    const $ = (id) => document.getElementById(id);
+    const body = document.body;
+    const canvas = $("stage");
+    const header = $("site-header");
+    const menuToggle = $("menu-toggle");
+    const mobileMenu = $("mobile-menu");
+    const heroSection = $("hero");
+    const labSection = $("lab");
+    const heroLabel = $("hero-label");
+    const heroLines = Array.from(document.querySelectorAll("#hero-headline .ln-in"));
+    const heroCopyLines = Array.from(document.querySelectorAll("#hero-copy .cp-ln"));
+    const heroCta = $("hero-cta");
+    const heroCtaLabel = heroCta.querySelector(".btn-primary-label");
+    const heroPanelsWrap = $("hero-panels");
+    const panel1 = $("panel-1");
+    const panel2 = $("panel-2");
+    const panel1Title = panel1.querySelector(".panel-title-in");
+    const panel2Title = panel2.querySelector(".panel-title-in");
+    const panel1Stats = panel1.querySelector(".panel-stats");
+    const panel2Stats = panel2.querySelector(".panel-stats");
+    const ruleSeg1 = $("rule-seg-1");
+    const ruleSeg2 = $("rule-seg-2");
+    const bars = Array.from(document.querySelectorAll("#panel-bars .bar"));
+    const dotMatrixEl = $("dot-matrix");
+    const customerLine = $("customer-line");
+    const logoStrip = $("logo-strip");
+    const logoTrack = $("logo-track");
+    const labLabel = $("lab-label");
+    const labLines = Array.from(document.querySelectorAll("#lab-headline .ln-in"));
+    const labCardsWrap = $("lab-cards");
+    const labCards = [$("lab-card-1"), $("lab-card-2"), $("lab-card-3")];
+    const labCta = $("lab-cta");
+    const labCtaLabel = labCta.querySelector(".btn-primary-label");
+    const slotHero = $("slot-hero");
+    const slotLab = $("slot-lab");
+    const scrollbar = $("scrollbar");
+    const scrollbarThumb = $("scrollbar-thumb");
+
+    /* -------------------------------------------------------------------------
+       Build repeating DOM structures: Dot matrix, logo strip, lab SVGs
+       ------------------------------------------------------------------------- */
+    const DOT_PATTERN = [
+      "010110101010",
+      "110111111011",
+      "111001100110",
+      "010110110110",
+      "001110010011",
+      "110100110110",
+      "010001101001",
+    ];
+    const dotRows = [];
+    for (const rowStr of DOT_PATTERN) {
+      const rowEl = document.createElement("div");
+      rowEl.className = "dot-row";
+      for (const ch of rowStr) {
+        const dot = document.createElement("span");
+        dot.className = ch === "1" ? "dot-cell on" : "dot-cell";
+        rowEl.appendChild(dot);
+      }
+      dotMatrixEl.appendChild(rowEl);
+      dotRows.push(rowEl);
+    }
+
+    const LOGOS = [
+      { text: "Norvane", cls: "logo-norvane" },
+      { text: "HALDT", cls: "logo-haldt" },
+      { text: "tidewell_", cls: "logo-tidewell" },
+      { text: "OSKRA", cls: "logo-oskra" },
+      { text: "Pellimont", cls: "logo-pellimont" },
+      { text: "QUAYE", cls: "logo-quaye" },
+    ];
+    for (let rep = 0; rep < 3; rep++) {
+      for (const l of LOGOS) {
+        const sp = document.createElement("span");
+        sp.className = "logo-item " + l.cls;
+        sp.textContent = l.text;
+        logoTrack.appendChild(sp);
+      }
+    }
+
+    function buildLabDotGrids() {
+      const SVG_NS = "http://www.w3.org/2000/svg";
+      const el = (tag, attrs) => {
+        const n = document.createElementNS(SVG_NS, tag);
+        for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, String(v));
+        return n;
+      };
+      const step = 37.4;
+      const ox = 0.4;
+      const oy = 0.2;
+      const pt = (c, r) => [ox + c * step, oy + r * step];
+      const key = (c, r) => `${c},${r}`;
+
+      const configs = [
+        {
+          svg: $("lab-svg-1"),
+          id: "g1",
+          orbR: 49.5,
+          centerDot: false,
+          shield: true,
+          orange: new Set(["0,2", "1,2", "2,2", "6,2", "7,2", "8,2"]),
+          halos: [],
+          path: null,
+        },
+        {
+          svg: $("lab-svg-2"),
+          id: "g2",
+          orbR: 22,
+          centerDot: true,
+          shield: false,
+          orange: new Set([
+            "1,0", "3,0", "6,0", "7,0", "8,0",
+            "0,1", "6,1",
+            "0,2", "1,2", "2,2", "3,2", "5,2", "6,2", "7,2", "8,2",
+            "2,3", "8,3",
+            "0,4", "4,4", "7,4",
+          ]),
+          halos: ["1,0", "8,0", "2,3", "0,4", "7,4"],
+          path: null,
+        },
+        {
+          svg: $("lab-svg-3"),
+          id: "g3",
+          orbR: 22,
+          centerDot: true,
+          shield: false,
+          orange: new Set([
+            "1,0", "3,0", "6,0", "7,0", "8,0",
+            "0,1", "6,1",
+            "0,2", "1,2", "2,2", "3,2", "5,2", "6,2", "7,2", "8,2",
+            "8,3",
+            "0,4", "4,4", "7,4",
+          ]),
+          halos: [],
+          path: [
+            [1, 0], [0, 1], [0, 2], [1, 2], [0, 4], [4, 4],
+            [2, 2], [3, 2], [3, 0], [4, 2], [5, 2], [6, 0],
+            [6, 1], [7, 0], [6, 2], [7, 2], [8, 0], [8, 3],
+            [7, 4], [4, 2],
+          ],
+        },
+      ];
+
+      for (const cfg of configs) {
+        const defs = el("defs", {});
+        const grad = el("radialGradient", {
+          id: `orb-${cfg.id}`,
+          cx: "50%", cy: "50%", r: "50%",
+        });
+        [
+          ["0%", "0.05"],
+          ["45%", "0.07"],
+          ["70%", "0.21"],
+          ["88%", "0.42"],
+          ["100%", "0.53"],
+        ].forEach(([offset, op]) => {
+          grad.appendChild(el("stop", { offset, "stop-color": "#e88a5c", "stop-opacity": op }));
+        });
+        defs.appendChild(grad);
+
+        if (cfg.halos.length) {
+          const hGrad = el("radialGradient", {
+            id: `halo-${cfg.id}`,
+            cx: "50%", cy: "50%", r: "50%",
+          });
+          hGrad.appendChild(el("stop", { offset: "0%", "stop-color": "#e88a5c", "stop-opacity": "0" }));
+          hGrad.appendChild(el("stop", { offset: "30%", "stop-color": "#e88a5c", "stop-opacity": "0.05" }));
+          hGrad.appendChild(el("stop", { offset: "100%", "stop-color": "#e88a5c", "stop-opacity": "0.36" }));
+          defs.appendChild(hGrad);
+        }
+
+        cfg.svg.appendChild(defs);
+
+        const [cx, cy] = pt(4, 2);
+
+        if (cfg.path) {
+          const d = cfg.path
+            .map(([c, r], i) => {
+              const [x, y] = pt(c, r);
+              return `${i === 0 ? "M" : "L"}${x.toFixed(2)} ${y.toFixed(2)}`;
+            })
+            .join(" ");
+          cfg.svg.appendChild(el("path", {
+            d,
+            fill: "none",
+            stroke: "#ee8b52",
+            "stroke-opacity": "0.34",
+            "stroke-width": "1",
+            "stroke-linejoin": "round",
+          }));
+        }
+
+        for (const h of cfg.halos) {
+          const [c, r] = h.split(",").map(Number);
+          const [x, y] = pt(c, r);
+          cfg.svg.appendChild(el("circle", {
+            cx: x.toFixed(2),
+            cy: y.toFixed(2),
+            r: "10.7",
+            fill: `url(#halo-${cfg.id})`,
+            stroke: "#e8a07c",
+            "stroke-opacity": "0.22",
+            "stroke-width": "0.8",
+          }));
+        }
+
+        for (let r = 0; r < 5; r++) {
+          for (let c = 0; c < 9; c++) {
+            const [x, y] = pt(c, r);
+            const dist = Math.hypot(x - cx, y - cy);
+            if (dist < cfg.orbR) continue;
+            const isOn = cfg.orange.has(key(c, r));
+            cfg.svg.appendChild(el("circle", {
+              cx: x.toFixed(2),
+              cy: y.toFixed(2),
+              r: "3.3",
+              fill: "#ee8b52",
+              "fill-opacity": isOn ? "1" : "0.26",
+            }));
+          }
+        }
+
+        cfg.svg.appendChild(el("circle", {
+          cx: cx.toFixed(2),
+          cy: cy.toFixed(2),
+          r: String(cfg.orbR),
+          fill: `url(#orb-${cfg.id})`,
+        }));
+
+        if (cfg.centerDot) {
+          cfg.svg.appendChild(el("circle", {
+            cx: cx.toFixed(2),
+            cy: cy.toFixed(2),
+            r: "3.3",
+            fill: "#ee8b52",
+          }));
+        }
+
+        if (cfg.shield) {
+          const g = el("g", { transform: `translate(${cx.toFixed(2)} ${cy.toFixed(2)})` });
+          g.appendChild(el("path", {
+            d: "M0-13.3 9.6-10.3Q11.6-9.6 11.6-7.6V1C11.6 8 6.5 12 0 14.3-6.5 12-11.6 8-11.6 1V-7.6Q-11.6-9.6-9.6-10.3ZM0-13.3V14.3M-11.6-1.2H11.6",
+            fill: "none",
+            stroke: "#f09a68",
+            "stroke-width": "2.5",
+            "stroke-linejoin": "round",
+            "stroke-linecap": "round",
+          }));
+          cfg.svg.appendChild(g);
+        }
+      }
+    }
+    buildLabDotGrids();
+
+    /* -------------------------------------------------------------------------
+       Math Helpers: Easing, Monotone Cubic Hermite, Periodic Tumble Spline
+       ------------------------------------------------------------------------- */
+    const clamp = (v, lo, hi) => (v < lo ? lo : v > hi ? hi : v);
+    const lerp = (a, b, t) => a + (b - a) * t;
+    const smoothstep = (e0, e1, x) => {
+      const t = clamp((x - e0) / (e1 - e0), 0, 1);
+      return t * t * (3 - 2 * t);
+    };
+    const out3 = (t) => 1 - Math.pow(1 - clamp(t, 0, 1), 3);
+    const out4 = (t) => 1 - Math.pow(1 - clamp(t, 0, 1), 4);
+    const soft = (t) => {
+      const c = clamp(t, 0, 1);
+      return c * c * (3 - 2 * c);
+    };
+
+    /* Fritsch-Carlson monotone cubic curve with flat ends */
+    function makeMonotoneCurve(pts) {
+      const n = pts.length;
+      const xs = pts.map((p) => p[0]);
+      const ys = pts.map((p) => p[1]);
+      const dxs = [];
+      const ms = [];
+      for (let i = 0; i < n - 1; i++) {
+        dxs.push(xs[i + 1] - xs[i]);
+        ms.push((ys[i + 1] - ys[i]) / (xs[i + 1] - xs[i]));
+      }
+      const c1 = new Array(n).fill(0);
+      c1[0] = 0;
+      c1[n - 1] = 0;
+      for (let i = 1; i < n - 1; i++) {
+        if (ms[i - 1] * ms[i] <= 0) {
+          c1[i] = 0;
+        } else {
+          const w1 = 2 * dxs[i] + dxs[i - 1];
+          const w2 = dxs[i] + 2 * dxs[i - 1];
+          c1[i] = (w1 + w2) / (w1 / ms[i - 1] + w2 / ms[i]);
+        }
+      }
+      return (x) => {
+        if (x <= xs[0]) return ys[0];
+        if (x >= xs[n - 1]) return ys[n - 1];
+        let i = 0;
+        while (i < n - 2 && x > xs[i + 1]) i++;
+        const h = dxs[i];
+        const t = (x - xs[i]) / h;
+        const t2 = t * t;
+        const t3 = t2 * t;
+        return (
+          (2 * t3 - 3 * t2 + 1) * ys[i] +
+          (t3 - 2 * t2 + t) * h * c1[i] +
+          (-2 * t3 + 3 * t2) * ys[i + 1] +
+          (t3 - t2) * h * c1[i + 1]
+        );
+      };
+    }
+
+    const curvePan = makeMonotoneCurve([[0, 0], [0.18, 0.42], [0.40, 0.63], [0.56, 0.69], [1, 1]]);
+    const curvePush = makeMonotoneCurve([[0, 0], [0.10, 0.06], [0.46, 1], [0.56, 0.96], [0.86, 0.05], [1, 0]]);
+    const curveCubeY = makeMonotoneCurve([[0, 0.680], [0.17, 0.430], [0.45, 0.690], [0.55, 0.705], [0.80, 0.110], [1, -0.058]]);
+    const curveCubeSize = makeMonotoneCurve([[0, 1], [0.15, 1.06], [0.46, 1.72], [0.56, 1.72], [0.84, 1.03], [1, 1]]);
+    const curveTumble = makeMonotoneCurve([[0, 1], [0.13, 0], [0.80, 0], [0.97, 1]]);
+
+    const TUMBLE_PERIOD = 4.95;
+    const TUMBLE_KEYS = [
+      [0.00,  23,   0,   0,  0.000],
+      [0.42,  40,  -3,   0,  0.006],
+      [0.80,  68, -12,   1,  0.004],
+      [1.10,  84, -21,   3, -0.004],
+      [1.40, 116, -20, -15, -0.016],
+      [1.72, 163,  -3, -11, -0.036],
+      [2.04, 178,   2,  29, -0.052],
+      [2.37, 185,  -8,   4, -0.082],
+      [2.70, 190, -15, -20, -0.108],
+      [3.03, 196,  -7, -14, -0.134],
+      [3.36, 211,   0,  -1, -0.150],
+      [3.69, 236, -25,   7, -0.136],
+      [4.02, 246, -33,  22, -0.100],
+      [4.35, 268, -25,   4, -0.040],
+      [4.68, 281,  -9,   1, -0.008],
+    ];
+
+    function makePeriodicSpline(keys, col, wrapAdd = 0) {
+      const n = keys.length;
+      const tAt = (i) => {
+        if (i < 0) return keys[i + n][0] - TUMBLE_PERIOD;
+        if (i >= n) return keys[i - n][0] + TUMBLE_PERIOD;
+        return keys[i][0];
+      };
+      const vAt = (i) => {
+        if (i < 0) return keys[i + n][col] - wrapAdd;
+        if (i >= n) return keys[i - n][col] + wrapAdd;
+        return keys[i][col];
+      };
+      const m = new Array(n);
+      for (let i = 0; i < n; i++) {
+        m[i] = (vAt(i + 1) - vAt(i - 1)) / (tAt(i + 1) - tAt(i - 1));
+      }
+      return (time) => {
+        const cycles = Math.floor(time / TUMBLE_PERIOD);
+        const s = time - cycles * TUMBLE_PERIOD;
+        let i = 0;
+        while (i < n - 1 && s >= keys[i + 1][0]) i++;
+        const t0 = tAt(i);
+        const t1 = tAt(i + 1);
+        const h = t1 - t0;
+        const u = (s - t0) / h;
+        const u2 = u * u;
+        const u3 = u2 * u;
+        const y0 = vAt(i);
+        const y1 = vAt(i + 1);
+        const m0 = m[i];
+        const m1 = m[(i + 1) % n];
+        const val =
+          (2 * u3 - 3 * u2 + 1) * y0 +
+          (u3 - 2 * u2 + u) * h * m0 +
+          (-2 * u3 + 3 * u2) * y1 +
+          (u3 - u2) * h * m1;
+        return val + cycles * wrapAdd;
+      };
+    }
+
+    const tumbleYaw = makePeriodicSpline(TUMBLE_KEYS, 1, 270);
+    const tumblePitch = makePeriodicSpline(TUMBLE_KEYS, 2, 0);
+    const tumbleRoll = makePeriodicSpline(TUMBLE_KEYS, 3, 0);
+    const tumbleHeight = makePeriodicSpline(TUMBLE_KEYS, 4, 0);
+
+    /* -------------------------------------------------------------------------
+       Precompute 40 Golden-Angle Spines
+       ------------------------------------------------------------------------- */
+    const SPINE_COUNT = 40;
+    const spineDirs = new Float32Array(SPINE_COUNT * 3);
+    const spineLens = new Float32Array(SPINE_COUNT);
+    const goldenAngle = Math.PI * (3 - Math.sqrt(5));
+    for (let i = 0; i < SPINE_COUNT; i++) {
+      const y = 1 - (2 * (i + 0.5)) / SPINE_COUNT;
+      const r = Math.sqrt(Math.max(0, 1 - y * y));
+      const theta = i * goldenAngle;
+      spineDirs[i * 3 + 0] = Math.cos(theta) * r;
+      spineDirs[i * 3 + 1] = y;
+      spineDirs[i * 3 + 2] = Math.sin(theta) * r;
+      // Deterministic hash in [0.35, 0.49]
+      const h = Math.sin(i * 127.1 + 311.7) * 43758.5453123;
+      const frac = h - Math.floor(h);
+      spineLens[i] = 0.35 + frac * 0.14;
+    }
+
+    /* -------------------------------------------------------------------------
+       Rotation Matrix (Y yaw -> X pitch -> Z roll)
+       ------------------------------------------------------------------------- */
+    function buildCubeMatrix(yawDeg, pitchDeg, rollDeg) {
+      const yr = (yawDeg * Math.PI) / 180;
+      const pr = (pitchDeg * Math.PI) / 180;
+      const rr = (rollDeg * Math.PI) / 180;
+      const cy = Math.cos(yr), sy = Math.sin(yr);
+      const cp = Math.cos(pr), sp = Math.sin(pr);
+      const cr = Math.cos(rr), sr = Math.sin(rr);
+      // M = Ry * Rx * Rz (column-major mat3 for GLSL)
+      return new Float32Array([
+        cy * cr + sy * sp * sr,  cp * sr,  -sy * cr + cy * sp * sr,
+        -cy * sr + sy * sp * cr, cp * cr,   sy * sr + cy * sp * cr,
+        sy * cp,                 -sp,       cy * cp,
+      ]);
+    }
+
+    /* -------------------------------------------------------------------------
+       Layout State & Measurements (never read DOM during animation frames)
+       ------------------------------------------------------------------------- */
+    let vw = window.innerWidth;
+    let vh = window.innerHeight;
+    let lastResizeW = vw;
+    let lastResizeH = vh;
+    let isWide = false;
+    let uUnit = 1;
+    let maxScroll = 1;
+    let logoLoopW = 1;
+    let baseGlassRects = {
+      panel1: null,
+      panel2: null,
+      labLabel: null,
+      labCards: [null, null, null],
+    };
+    let slotMetrics = {
+      heroCenterDocY: 0,
+      heroH: 300,
+      labCenterDocY: 0,
+      labH: 300,
+    };
+
+    function measureBaseRect(el) {
+      const prevT = el.style.transform;
+      const prevO = el.style.opacity;
+      el.style.transform = "none";
+      const r = el.getBoundingClientRect();
+      el.style.transform = prevT;
+      el.style.opacity = prevO;
+      return { left: r.left, top: r.top, width: r.width, height: r.height };
+    }
+
+    function computeLayout(forceResize = false) {
+      const nw = window.innerWidth;
+      const nh = document.documentElement.clientHeight || window.innerHeight;
+      const nextWide = nw >= 1000 && nh >= 600 && nw / nh >= 1.2;
+
+      // In flow mode, ignore mobile address-bar-only height jitters < 160px
+      if (!forceResize && !nextWide && !isWide && nw === lastResizeW && Math.abs(nh - lastResizeH) < 160) {
+        return false;
+      }
+
+      vw = nw;
+      vh = nh;
+      lastResizeW = nw;
+      lastResizeH = nh;
+      isWide = nextWide;
+
+      body.classList.toggle("mode-wide", isWide);
+      body.classList.toggle("mode-flow", !isWide);
+
+      if (isWide) {
+        uUnit = Math.min(vw / 1440, vh / 974);
+        document.documentElement.style.setProperty("--u", `${uUnit}px`);
+        document.documentElement.style.setProperty("--m", "20px");
+        closeMenu();
+      } else {
+        const m = vw < 600 ? 20 : 40;
+        const c = Math.max(200, vw - 2 * m);
+        const panelCols = c >= 656 ? 2 : 1;
+        const panelGap = 16;
+        const pu = Math.min(1.12, (c - panelGap * (panelCols - 1)) / panelCols / 428);
+        document.documentElement.style.setProperty("--m", `${m}px`);
+        document.documentElement.style.setProperty("--c", `${c}px`);
+        document.documentElement.style.setProperty("--pu", `${pu}px`);
+        heroPanelsWrap.classList.toggle("cols-2", panelCols === 2);
+        labCardsWrap.classList.toggle("cols-2", vw >= 736);
+      }
+
+      // Measure scroll height
+      const docH = document.documentElement.scrollHeight;
+      maxScroll = Math.max(1, docH - vh);
+
+      // Measure logo strip one-set width
+      const firstSet = Array.from(logoTrack.children).slice(0, LOGOS.length);
+      if (firstSet.length > 0) {
+        const style = getComputedStyle(logoTrack);
+        const gap = parseFloat(style.columnGap || style.gap) || 0;
+        const w = firstSet.reduce((acc, el) => acc + el.getBoundingClientRect().width, 0) + gap * firstSet.length;
+        logoLoopW = Math.max(1, w);
+      }
+
+      // Measure viewport-relative glass rects (NEVER add scrollY on pinned wide sections!)
+      if (isWide) {
+        const prevHeroT = heroSection.style.transform;
+        const prevLabT = labSection.style.transform;
+        heroSection.style.transform = "none";
+        labSection.style.transform = "none";
+
+        baseGlassRects.panel1 = measureBaseRect(panel1);
+        baseGlassRects.panel2 = measureBaseRect(panel2);
+        baseGlassRects.labLabel = measureBaseRect(labLabel);
+        baseGlassRects.labCards = labCards.map(measureBaseRect);
+
+        heroSection.style.transform = prevHeroT;
+        labSection.style.transform = prevLabT;
+      } else {
+        const sy = window.scrollY || window.pageYOffset || 0;
+        const hr = slotHero.getBoundingClientRect();
+        const lr = slotLab.getBoundingClientRect();
+        slotMetrics.heroCenterDocY = hr.top + sy + hr.height * 0.5;
+        slotMetrics.heroH = hr.height;
+        slotMetrics.labCenterDocY = lr.top + sy + lr.height * 0.5;
+        slotMetrics.labH = lr.height;
+      }
+
+      resizeCanvas();
+      updateScrollbar();
+      return true;
+    }
+
+    /* -------------------------------------------------------------------------
+       WebGL 2 Shaders & Pipeline
+       ------------------------------------------------------------------------- */
+    const FULLSCREEN_VS = `#version 300 es
+      in vec2 aPos;
+      out vec2 vUv;
+      void main() {
+        vUv = aPos * 0.5 + 0.5;
+        gl_Position = vec4(aPos, 0.0, 1.0);
+      }
+    `;
+
+    // Prep shader: stretches bottom rocks (>860 of 1519) & matches 3x3 color grid
+    const PREP_FS = `#version 300 es
+      precision highp float;
+      in vec2 vUv;
+      out vec4 outColor;
+      uniform sampler2D uTex;
+      uniform int uIsBack;
+
+      vec3 mix3(vec3 a, vec3 b, vec3 c, float t) {
+        return t < 0.5 ? mix(a, b, t * 2.0) : mix(b, c, (t - 0.5) * 2.0);
+      }
+
+      vec3 sampleGrid(
+        vec3 t0, vec3 t1, vec3 t2,
+        vec3 m0, vec3 m1, vec3 m2,
+        vec3 b0, vec3 b1, vec3 b2,
+        vec2 uv
+      ) {
+        vec3 rT = mix3(t0, t1, t2, uv.x);
+        vec3 rM = mix3(m0, m1, m2, uv.x);
+        vec3 rB = mix3(b0, b1, b2, uv.x);
+        return mix3(rT, rM, rB, uv.y);
+      }
+
+      void main() {
+        float y = vUv.y * 1519.0;
+        float q = max(0.0, (y - 860.0) / 659.0);
+        float srcY = y - 97.0 * q * q * (2.0 - q);
+        vec2 srcUv = vec2(vUv.x, clamp(srcY / 1422.0, 0.0, 1.0));
+        vec4 texel = texture(uTex, srcUv);
+        vec3 gain;
+        if (uIsBack == 0) {
+          gain = sampleGrid(
+            vec3(0.74, 0.81, 0.91), vec3(0.84, 0.87, 0.98), vec3(0.83, 0.86, 0.98),
+            vec3(0.97, 0.98, 1.02), vec3(0.90, 0.89, 0.94), vec3(0.66, 0.68, 0.75),
+            vec3(0.83, 0.83, 0.81), vec3(0.78, 0.76, 0.74), vec3(0.55, 0.56, 0.53),
+            vUv
+          );
+        } else {
+          vec3 mesa = sampleGrid(
+            vec3(0.88, 0.87, 0.92), vec3(0.84, 0.82, 0.88), vec3(0.85, 0.83, 0.87),
+            vec3(0.82, 0.81, 0.86), vec3(0.81, 0.78, 0.82), vec3(0.83, 0.80, 0.82),
+            vec3(0.82, 0.81, 0.85), vec3(0.79, 0.75, 0.78), vec3(0.81, 0.78, 0.79),
+            vUv
+          );
+          vec3 sky = sampleGrid(
+            vec3(0.96, 0.97, 0.91), vec3(0.93, 0.95, 0.90), vec3(0.93, 0.95, 0.90),
+            vec3(0.99, 0.98, 0.91), vec3(0.97, 0.95, 0.88), vec3(0.95, 0.93, 0.88),
+            vec3(0.98, 0.96, 0.90), vec3(0.97, 0.95, 0.88), vec3(0.95, 0.93, 0.88),
+            vUv
+          );
+          float w = clamp(((texel.r - texel.b) * 255.0 - 58.0) / 30.0, 0.0, 1.0);
+          w = w * w * (3.0 - 2.0 * w);
+          gain = mix(sky, mesa, w);
+        }
+        outColor = vec4(clamp(texel.rgb * gain, 0.0, 1.0), texel.a);
+      }
+    `;
+
+    // Layer draw (screen coords top-down)
+    const LAYER_FS = `#version 300 es
+      precision highp float;
+      in vec2 vUv;
+      out vec4 outColor;
+      uniform sampler2D uTex;
+      uniform vec2 uRes;
+      uniform float uScale;
+      uniform float uCenterCol;
+      uniform float uPanOffset;
+      uniform float uZoom;
+      uniform int uFlipTop;
+
+      void main() {
+        vec2 uvScreen = vec2(vUv.x, uFlipTop == 1 ? 1.0 - vUv.y : vUv.y);
+        float sx = uvScreen.x * uRes.x;
+        float sy = uvScreen.y * uRes.y;
+        float px = 0.5 * uRes.x + (sx - 0.5 * uRes.x) / uZoom;
+        float py = 0.44 * uRes.y + (sy - 0.44 * uRes.y) / uZoom;
+        float ix = uCenterCol + (px - 0.5 * uRes.x) / uScale;
+        float iy = (py + uPanOffset) / uScale;
+        vec2 uv = vec2(ix / 1600.0, iy / 1519.0);
+        outColor = texture(uTex, clamp(uv, 0.0, 1.0));
+      }
+    `;
+
+    // Direct copy shader (for FBO downsampling / reflection)
+    const COPY_FS = `#version 300 es
+      precision highp float;
+      in vec2 vUv;
+      out vec4 outColor;
+      uniform sampler2D uTex;
+      void main() {
+        outColor = texture(uTex, vUv);
+      }
+    `;
+
+    // Separable Gaussian blur shader (13 linear-sampled taps cover +-3.5 sigma)
+    const BLUR_FS = `#version 300 es
+      precision highp float;
+      in vec2 vUv;
+      out vec4 outColor;
+      uniform sampler2D uTex;
+      uniform vec2 uDir;
+      uniform float uSigma;
+
+      void main() {
+        float s = max(uSigma, 0.5);
+        vec3 sum = texture(uTex, vUv).rgb;
+        float wSum = 1.0;
+        const int STEPS = 12;
+        for (int i = 1; i <= STEPS; i++) {
+          float off = float(i) * (s * 0.28);
+          float w = exp(-0.5 * (off * off) / (s * s));
+          sum += texture(uTex, clamp(vUv + uDir * off, 0.0, 1.0)).rgb * w;
+          sum += texture(uTex, clamp(vUv - uDir * off, 0.0, 1.0)).rgb * w;
+          wSum += 2.0 * w;
+        }
+        outColor = vec4(sum / wSum, 1.0);
+      }
+    `;
+
+    // Frosted glass card shader (rounded SDF + brightness + subtle anti-banding noise)
+    const GLASS_VS = `#version 300 es
+      in vec2 aPos;
+      out vec2 vLocal;
+      out vec2 vScreenUv;
+      uniform vec4 uRect; // x, y (from top), w, h in CSS px
+      uniform vec2 uViewport; // vw, vh in CSS px
+      void main() {
+        vLocal = aPos * 0.5 + 0.5;
+        vec2 px = uRect.xy + vLocal * uRect.zw;
+        vec2 clip = vec2(
+          (px.x / uViewport.x) * 2.0 - 1.0,
+          1.0 - (px.y / uViewport.y) * 2.0
+        );
+        vScreenUv = vec2(px.x / uViewport.x, 1.0 - px.y / uViewport.y);
+        gl_Position = vec4(clip, 0.0, 1.0);
+      }
+    `;
+
+    const GLASS_FS = `#version 300 es
+      precision highp float;
+      in vec2 vLocal;
+      in vec2 vScreenUv;
+      out vec4 outColor;
+      uniform sampler2D uBlurTex;
+      uniform vec2 uSize;
+      uniform float uRadius;
+      uniform float uBrightness;
+      uniform float uAdd;
+      uniform float uOpacity;
+
+      float hash21(vec2 p) {
+        p = fract(p * vec2(123.34, 456.21));
+        p += dot(p, p + 45.32);
+        return fract(p.x * p.y);
+      }
+
+      void main() {
+        vec2 halfSz = uSize * 0.5;
+        vec2 p = (vLocal - 0.5) * uSize;
+        vec2 q = abs(p) - halfSz + vec2(uRadius);
+        float dist = length(max(q, 0.0)) + min(max(q.x, q.y), 0.0) - uRadius;
+        float alpha = (1.0 - smoothstep(-0.6, 0.6, dist)) * uOpacity;
+        if (alpha <= 0.002) discard;
+
+        vec3 col = texture(uBlurTex, clamp(vScreenUv, 0.0, 1.0)).rgb;
+        col = col * uBrightness + vec3(uAdd);
+        float n = (hash21(gl_FragCoord.xy) - 0.5) * (1.5 / 255.0);
+        col = clamp(col + n, 0.0, 1.0);
+        outColor = vec4(col, alpha);
+      }
+    `;
+
+    // Amber Glass Cube — Real-Time Ray-Traced Fragment Shader
+    const CUBE_VS = `#version 300 es
+      in vec2 aPos;
+      out vec2 vQuad;
+      uniform vec2 uCenter;   // CSS px from top-left
+      uniform float uQuadHalf; // CSS px half-width of bounding quad
+      uniform vec2 uViewport;  // vw, vh in CSS px
+      void main() {
+        vQuad = aPos;
+        vec2 px = uCenter + aPos * uQuadHalf;
+        vec2 clip = vec2(
+          (px.x / uViewport.x) * 2.0 - 1.0,
+          1.0 - (px.y / uViewport.y) * 2.0
+        );
+        gl_Position = vec4(clip, 0.0, 1.0);
+      }
+    `;
+
+    const CUBE_FS = `#version 300 es
+      precision highp float;
+      in vec2 vQuad;
+      out vec4 outColor;
+
+      uniform sampler2D uReflTex;
+      uniform mat3 uRot;
+      uniform mat3 uInvRot;
+      uniform float uQuadToCube; // uQuadHalf / cubeSize
+      uniform vec2 uCubeEnvUv;   // cube center UV inside 768x683 reflection canyon image
+      uniform int uSamples;      // 4, 2, or 1
+      uniform vec3 uSpineDir[40];
+      uniform float uSpineLen[40];
+      uniform float uPixelSize;  // pixel size in cube-local units
+
+      const vec3 BOX_HALF = vec3(0.47, 0.55, 0.47);
+      const vec3 BUG_RAD = vec3(0.162, 0.262, 0.152);
+      const float IOR = 1.46;
+      const float BORDER_OUT = 0.084;
+      const float BORDER_IN = 0.052;
+      const vec3 ABSORB = vec3(0.050, 0.560, 1.420) * 0.86;
+      const vec3 GLOW = vec3(0.120, 0.034, 0.005);
+      const vec3 SUN_DIR = normalize(vec3(-0.80, 0.26, -0.52));
+      const vec3 SUN_COL = vec3(1.35, 0.95, 0.62);
+      const vec3 GLINT_DIR = normalize(vec3(-0.44, 0.07, -0.895));
+
+      float hash31(vec3 p) {
+        p = fract(p * 0.3183099 + 0.1);
+        p *= 17.0;
+        return fract(p.x * p.y * p.z * (p.x + p.y + p.z));
+      }
+
+      float noise3(vec3 x) {
+        vec3 i = floor(x);
+        vec3 f = fract(x);
+        f = f * f * (3.0 - 2.0 * f);
+        return mix(
+          mix(
+            mix(hash31(i + vec3(0.0, 0.0, 0.0)), hash31(i + vec3(1.0, 0.0, 0.0)), f.x),
+            mix(hash31(i + vec3(0.0, 1.0, 0.0)), hash31(i + vec3(1.0, 1.0, 0.0)), f.x),
+            f.y
+          ),
+          mix(
+            mix(hash31(i + vec3(0.0, 0.0, 1.0)), hash31(i + vec3(1.0, 0.0, 1.0)), f.x),
+            mix(hash31(i + vec3(0.0, 1.0, 1.0)), hash31(i + vec3(1.0, 1.0, 1.0)), f.x),
+            f.y
+          ),
+          f.z
+        );
+      }
+
+      vec2 mirrorUv(vec2 uv) {
+        vec2 t = mod(uv, 2.0);
+        if (t.x < 0.0) t.x += 2.0;
+        if (t.y < 0.0) t.y += 2.0;
+        return vec2(
+          t.x > 1.0 ? 2.0 - t.x : t.x,
+          t.y > 1.0 ? 2.0 - t.y : t.y
+        );
+      }
+
+      vec3 sampleEnv(vec3 dirW) {
+        vec2 uv = uCubeEnvUv + vec2(dirW.x * 0.34, -dirW.y * 0.38);
+        vec3 col = texture(uReflTex, mirrorUv(uv)).rgb;
+        col = col * col;
+        float viewDark = mix(1.0, 0.55, smoothstep(0.0, 0.55, dirW.z));
+        col *= viewDark;
+        float sDot = max(dot(dirW, SUN_DIR), 0.0);
+        col += SUN_COL * (pow(sDot, 26.0) * 1.15 + pow(sDot, 5.0) * 0.09);
+        return col;
+      }
+
+      // Ray-box intersection (in cube-local space)
+      bool hitBox(vec3 ro, vec3 rd, out float t0, out float t1, out vec3 n0, out vec3 n1) {
+        vec3 invD = 1.0 / (rd + vec3(1e-7));
+        vec3 tMin = (-BOX_HALF - ro) * invD;
+        vec3 tMax = ( BOX_HALF - ro) * invD;
+        vec3 tA = min(tMin, tMax);
+        vec3 tB = max(tMin, tMax);
+        t0 = max(max(tA.x, tA.y), tA.z);
+        t1 = min(min(tB.x, tB.y), tB.z);
+        if (t1 < max(t0, 0.0)) return false;
+
+        n0 = vec3(0.0);
+        if (tA.x >= tA.y && tA.x >= tA.z) n0.x = rd.x > 0.0 ? -1.0 : 1.0;
+        else if (tA.y >= tA.z) n0.y = rd.y > 0.0 ? -1.0 : 1.0;
+        else n0.z = rd.z > 0.0 ? -1.0 : 1.0;
+
+        n1 = vec3(0.0);
+        if (tB.x <= tB.y && tB.x <= tB.z) n1.x = rd.x > 0.0 ? 1.0 : -1.0;
+        else if (tB.y <= tB.z) n1.y = rd.y > 0.0 ? 1.0 : -1.0;
+        else n1.z = rd.z > 0.0 ? 1.0 : -1.0;
+        return true;
+      }
+
+      // Cut-glass mitred border & normal perturbation
+      void evalBorder(
+        vec3 p, vec3 baseN, float width,
+        out vec3 outN, out float borderMask, out float edgeLine, out float streak
+      ) {
+        vec3 ap = abs(p);
+        vec2 uv, hb, sgn;
+        vec3 axU, axV;
+        if (abs(baseN.x) > 0.5) {
+          uv = p.zy; hb = BOX_HALF.zy; sgn = sign(p.zy);
+          axU = vec3(0.0, 0.0, 1.0); axV = vec3(0.0, 1.0, 0.0);
+        } else if (abs(baseN.y) > 0.5) {
+          uv = p.xz; hb = BOX_HALF.xz; sgn = sign(p.xz);
+          axU = vec3(1.0, 0.0, 0.0); axV = vec3(0.0, 0.0, 1.0);
+        } else {
+          uv = p.xy; hb = BOX_HALF.xy; sgn = sign(p.xy);
+          axU = vec3(1.0, 0.0, 0.0); axV = vec3(0.0, 1.0, 0.0);
+        }
+
+        float dU = hb.x - abs(uv.x);
+        float dV = hb.y - abs(uv.y);
+        float dMin = min(dU, dV);
+        borderMask = 1.0 - smoothstep(width - 0.008, width + 0.003, dMin);
+
+        // Mitre direction leans outwards by ~0.5
+        vec3 slopeDir = dU < dV ? axU * sgn.x : axV * sgn.y;
+        vec3 n = baseN;
+        if (borderMask > 0.001) {
+          n = normalize(baseN + slopeDir * (0.50 * borderMask));
+          float n1 = noise3(p * 26.0) - 0.5;
+          float n2 = noise3(p * 68.0 + 7.3) - 0.5;
+          n = normalize(n + (axU * n1 + axV * n2) * (0.095 * borderMask + 0.018));
+        } else {
+          float n1 = noise3(p * 9.0) - 0.5;
+          float n2 = noise3(p * 21.0 + 3.1) - 0.5;
+          n = normalize(baseN + (axU * n1 + axV * n2) * 0.024);
+        }
+        outN = n;
+
+        // Edge highlights: bright amber inner edge, fainter mitre & outer edge
+        float innerLine = exp(-pow((dMin - width) / 0.0065, 2.0));
+        float outerLine = exp(-pow(dMin / 0.0085, 2.0)) * 0.55;
+        float mitreDist = abs(dU - dV);
+        float mitreLine = exp(-pow(mitreDist / 0.0065, 2.0)) * borderMask * 0.48;
+        edgeLine = clamp(innerLine + outerLine + mitreLine, 0.0, 1.0);
+
+        // Darker streaks along border length
+        float along = dU < dV ? uv.y : uv.x;
+        streak = mix(0.68, 1.08, noise3(vec3(along * 22.0, dMin * 42.0, baseN.x * 3.0 + baseN.z * 5.0)));
+      }
+
+      // Ray-ellipsoid intersection for bug body
+      bool hitBug(vec3 ro, vec3 rd, float tMax, out float tHit, out vec3 nHit) {
+        vec3 oro = ro / BUG_RAD;
+        vec3 ord = rd / BUG_RAD;
+        float a = dot(ord, ord);
+        float b = dot(oro, ord);
+        float c = dot(oro, oro) - 1.0;
+        float disc = b * b - a * c;
+        if (disc < 0.0) return false;
+        float t = (-b - sqrt(disc)) / a;
+        if (t < 0.002 || t >= tMax) return false;
+        tHit = t;
+        vec3 p = ro + rd * t;
+        vec3 baseN = normalize(p / (BUG_RAD * BUG_RAD));
+        float b1 = noise3(p * 34.0) - 0.5;
+        float b2 = noise3(p * 79.0 + 4.2) - 0.5;
+        nHit = normalize(baseN + vec3(b1, b2, -b1) * 0.28);
+        return true;
+      }
+
+      // Fast closest approach to tapered bent spine (2 segments)
+      float hitSpines(vec3 ro, vec3 rd, float tMax) {
+        float best = -1.0;
+        for (int i = 0; i < 40; i++) {
+          vec3 dir = uSpineDir[i];
+          float len = uSpineLen[i];
+          vec3 p0 = dir * (BUG_RAD * 0.86);
+          vec3 p1 = dir * (length(p0) + len * 0.52);
+          vec3 p2 = dir * (length(p0) + len) + vec3(0.0, -len * 0.14, 0.0);
+
+          // Segment 0: p0 -> p1
+          vec3 ba = p1 - p0;
+          float baLen2 = dot(ba, ba);
+          vec3 oa = ro - p0;
+          float b = dot(oa, rd);
+          float c = dot(oa, ba);
+          float d = dot(rd, ba);
+          float denom = baLen2 - d * d;
+          if (denom > 1e-6) {
+            float s = clamp((c - b * d) / denom, 0.0, 1.0);
+            float t = (s * d - b);
+            if (t > 0.002 && t < tMax) {
+              vec3 q = ro + rd * t;
+              vec3 onSeg = p0 + ba * s;
+              float r = mix(0.0066, 0.0038, s);
+              if (dot(q - onSeg, q - onSeg) < r * r) {
+                tMax = t;
+                best = t;
+              }
+            }
+          }
+
+          // Segment 1: p1 -> p2
+          vec3 ba2 = p2 - p1;
+          float ba2Len2 = dot(ba2, ba2);
+          vec3 oa2 = ro - p1;
+          float b2 = dot(oa2, rd);
+          float c2 = dot(oa2, ba2);
+          float d2 = dot(rd, ba2);
+          float denom2 = ba2Len2 - d2 * d2;
+          if (denom2 > 1e-6) {
+            float s2 = clamp((c2 - b2 * d2) / denom2, 0.0, 1.0);
+            float t2 = (s2 * d2 - b2);
+            if (t2 > 0.002 && t2 < tMax) {
+              vec3 q2 = ro + rd * t2;
+              vec3 onSeg2 = p1 + ba2 * s2;
+              float r2 = mix(0.0038, 0.0016, s2);
+              if (dot(q2 - onSeg2, q2 - onSeg2) < r2 * r2) {
+                tMax = t2;
+                best = t2;
+              }
+            }
+          }
+        }
+        return best;
+      }
+
+      vec3 shadeBug(vec3 nL, vec3 rdL) {
+        vec3 nW = normalize(uRot * nL);
+        vec3 vW = normalize(uRot * (-rdL));
+        vec3 lDir = normalize(vec3(0.55, 0.72, 0.65));
+        float ndl = max(dot(nW, lDir), 0.0);
+        vec3 h = normalize(lDir + vW);
+        float spec = pow(max(dot(nW, h), 0.0), 46.0);
+        float rim = pow(1.0 - max(dot(nW, vW), 0.0), 2.8);
+        vec3 base = vec3(0.012, 0.019, 0.012) + vec3(0.010, 0.014, 0.009) * ndl;
+        return base + vec3(0.95, 0.78, 0.64) * spec * 0.95 + vec3(0.32, 0.30, 0.28) * rim * 0.48;
+      }
+
+      float fresnelSchlick(float cosT, float f0) {
+        return f0 + (1.0 - f0) * pow(clamp(1.0 - cosT, 0.0, 1.0), 5.0);
+      }
+
+      vec4 traceSample(vec2 qPos) {
+        // Ray in world space (camera 3 cube units in front)
+        vec3 roW = vec3(0.0, 0.0, 3.0);
+        vec3 rdW = normalize(vec3(qPos.x, -qPos.y, -3.0));
+        vec3 ro = uInvRot * roW;
+        vec3 rd = normalize(uInvRot * rdW);
+
+        float t0, t1;
+        vec3 n0, n1;
+        if (!hitBox(ro, rd, t0, t1, n0, n1)) {
+          return vec4(0.0);
+        }
+
+        vec3 pEntry = ro + rd * t0;
+        vec3 nEntry;
+        float bMask, eLine, bStreak;
+        evalBorder(pEntry, n0, BORDER_OUT, nEntry, bMask, eLine, bStreak);
+
+        vec3 nEntryW = normalize(uRot * nEntry);
+        float cosI = clamp(dot(-rd, nEntry), 0.0, 1.0);
+        float fEntry = fresnelSchlick(cosI, 0.035);
+
+        vec3 reflDirW = reflect(rdW, nEntryW);
+        vec3 accum = sampleEnv(reflDirW) * fEntry;
+
+        // Broad white glint on faces turning to (-0.44, 0.07, -0.895)
+        vec3 faceNW = normalize(uRot * n0);
+        float glint = pow(max(dot(faceNW, -GLINT_DIR), 0.0), 4.0) * 0.24;
+        accum += vec3(1.0, 0.96, 0.92) * glint * (0.35 + 0.65 * fEntry);
+
+        // Amber edge highlight on outer entry face
+        accum += vec3(1.0, 0.50, 0.15) * eLine * 0.72;
+
+        // Refract into the cube
+        vec3 tintIn = mix(vec3(1.0), vec3(0.66, 0.27, 0.10) * bStreak, bMask);
+        vec3 through = (1.0 - fEntry) * tintIn;
+
+        vec3 curO = pEntry - n0 * 0.002;
+        vec3 curD = refract(rd, nEntry, 1.0 / IOR);
+        if (dot(curD, curD) < 0.001) curD = reflect(rd, nEntry);
+        curD = normalize(curD);
+
+        for (int bounce = 0; bounce < 4; bounce++) {
+          float bt0, bt1;
+          vec3 bn0, bn1;
+          if (!hitBox(curO, curD, bt0, bt1, bn0, bn1)) break;
+
+          // Check bug body & spines inside segment [0, bt1]
+          float bugT;
+          vec3 bugN;
+          bool hasBug = hitBug(curO, curD, bt1, bugT, bugN);
+          float spineT = (bounce <= 1) ? hitSpines(curO, curD, hasBug ? bugT : bt1) : -1.0;
+
+          if (spineT > 0.0) {
+            vec3 atten = exp(-ABSORB * spineT);
+            accum += through * GLOW * spineT * 0.65;
+            through *= atten;
+            accum += through * vec3(0.025, 0.014, 0.008);
+            through = vec3(0.0);
+            break;
+          }
+
+          if (hasBug) {
+            vec3 atten = exp(-ABSORB * bugT);
+            accum += through * GLOW * bugT * 0.65;
+            through *= atten;
+            accum += through * shadeBug(bugN, curD);
+            through = vec3(0.0);
+            break;
+          }
+
+          // Attenuation + faint orange internal scatter across segment
+          vec3 atten = exp(-ABSORB * bt1);
+          accum += through * GLOW * bt1;
+          through *= atten;
+
+          vec3 pExit = curO + curD * bt1;
+          vec3 nOut;
+          float bMaskOut, eLineOut, bStreakOut;
+          evalBorder(pExit, bn1, BORDER_IN, nOut, bMaskOut, eLineOut, bStreakOut);
+
+          accum += through * vec3(1.0, 0.50, 0.15) * eLineOut * 0.55;
+
+          // Going out: normal points inward
+          vec3 nIn = -nOut;
+          vec3 exitD = refract(curD, nIn, IOR);
+          float fOut = fresnelSchlick(clamp(dot(-curD, nIn), 0.0, 1.0), 0.035);
+
+          if (dot(exitD, exitD) > 0.001) {
+            vec3 tintOut = mix(vec3(1.0), vec3(0.84, 0.52, 0.30) * bStreakOut, bMaskOut);
+            vec3 exitW = normalize(uRot * normalize(exitD));
+            accum += through * (1.0 - fOut) * tintOut * sampleEnv(exitW);
+            through *= fOut;
+          }
+          // Total internal reflection or partial reflection continues
+          curD = normalize(reflect(curD, nIn));
+          curO = pExit - bn1 * 0.0025;
+        }
+
+        // Leftover light becomes deep amber
+        accum += through * vec3(0.20, 0.036, 0.006);
+
+        // Tone mapping: c / (1 + max(c - 0.82, 0) * 0.75), then sqrt
+        vec3 mapped = accum / (1.0 + max(accum - vec3(0.82), vec3(0.0)) * 0.75);
+        mapped = sqrt(max(mapped, vec3(0.0)));
+        return vec4(mapped, 1.0);
+      }
+
+      void main() {
+        vec2 qBase = vQuad * uQuadToCube;
+        vec4 col = vec4(0.0);
+
+        if (uSamples >= 4) {
+          vec2 o1 = vec2(-0.25, -0.375) * uPixelSize;
+          vec2 o2 = vec2( 0.375, -0.25) * uPixelSize;
+          vec2 o3 = vec2( 0.25,  0.375) * uPixelSize;
+          vec2 o4 = vec2(-0.375,  0.25) * uPixelSize;
+          col = (
+            traceSample(qBase + o1) +
+            traceSample(qBase + o2) +
+            traceSample(qBase + o3) +
+            traceSample(qBase + o4)
+          ) * 0.25;
+        } else if (uSamples == 2) {
+          vec2 o1 = vec2(-0.25, -0.25) * uPixelSize;
+          vec2 o2 = vec2( 0.25,  0.25) * uPixelSize;
+          col = (traceSample(qBase + o1) + traceSample(qBase + o2)) * 0.5;
+        } else {
+          col = traceSample(qBase);
+        }
+
+        // Separate smooth silhouette with 9 cheap hit tests when fewer than 4 rays
+        if (uSamples < 4) {
+          float hits = 0.0;
+          vec2 lastHitQp = qBase;
+          vec3 ro = uInvRot * vec3(0.0, 0.0, 3.0);
+          for (int gy = -1; gy <= 1; gy++) {
+            for (int gx = -1; gx <= 1; gx++) {
+              vec2 qp = qBase + vec2(float(gx), float(gy)) * (uPixelSize * 0.333);
+              vec3 rd = normalize(uInvRot * normalize(vec3(qp.x, -qp.y, -3.0)));
+              float t0, t1;
+              vec3 n0, n1;
+              if (hitBox(ro, rd, t0, t1, n0, n1)) {
+                hits += 1.0;
+                lastHitQp = qp;
+              }
+            }
+          }
+          float cov = hits / 9.0;
+          if (cov <= 0.001) discard;
+          if (col.a > 0.001) {
+            col.rgb /= col.a;
+          } else {
+            col = traceSample(lastHitQp);
+            if (col.a > 0.001) col.rgb /= col.a;
+          }
+          outColor = vec4(col.rgb, cov);
+        } else {
+          if (col.a <= 0.001) discard;
+          col.rgb /= col.a;
+          outColor = vec4(col.rgb, col.a);
+        }
+      }
+    `;
+
+    let gl = null;
+    let glReady = false;
+    let progs = {};
+    let quadBuf = null;
+    let frontTex = null;
+    let backTex = null;
+    let reflTex = null;
+    let halfFbo = null;
+    let quarterFbo = null;
+    let blurTmpFbo = null;
+    let blurOutFbo = null;
+    let imagesLoaded = false;
+    let assetsReady = false;
+    let contextLost = false;
+    let currentDpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    let baseDpr = currentDpr;
+    let maxRays = baseDpr > 1.25 ? 2 : 4;
+    let slowFrameAvg = 16;
+
+    function compileShader(type, src) {
+      const s = gl.createShader(type);
+      gl.shaderSource(s, src);
+      gl.compileShader(s);
+      if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) {
+        const log = gl.getShaderInfoLog(s);
+        gl.deleteShader(s);
+        throw new Error(log || "Shader compile error");
+      }
+      return s;
+    }
+
+    function createProgram(vsSrc, fsSrc) {
+      const vs = compileShader(gl.VERTEX_SHADER, vsSrc);
+      const fs = compileShader(gl.FRAGMENT_SHADER, fsSrc);
+      const p = gl.createProgram();
+      gl.attachShader(p, vs);
+      gl.attachShader(p, fs);
+      gl.linkProgram(p);
+      gl.deleteShader(vs);
+      gl.deleteShader(fs);
+      if (!gl.getProgramParameter(p, gl.LINK_STATUS)) {
+        throw new Error(gl.getProgramInfoLog(p) || "Program link error");
+      }
+      return p;
+    }
+
+    function createTexFbo(w, h, withMip = false) {
+      const tex = gl.createTexture();
+      gl.bindTexture(gl.TEXTURE_2D, tex);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, w, h, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, withMip ? gl.LINEAR_MIPMAP_LINEAR : gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+      const fbo = gl.createFramebuffer();
+      gl.bindFramebuffer(gl.FRAMEBUFFER, fbo);
+      gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, tex, 0);
+      gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+      return { fbo, tex, w, h };
+    }
+
+    function destroyFbo(obj) {
+      if (!obj || !gl) return;
+      gl.deleteTexture(obj.tex);
+      gl.deleteFramebuffer(obj.fbo);
+    }
+
+    function bindQuad(prog) {
+      gl.bindBuffer(gl.ARRAY_BUFFER, quadBuf);
+      const loc = gl.getAttribLocation(prog, "aPos");
+      gl.enableVertexAttribArray(loc);
+      gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+    }
+
+    function resizeCanvas() {
+      if (!gl || contextLost) return;
+      const cw = Math.max(1, Math.round(vw * currentDpr));
+      const ch = Math.max(1, Math.round(vh * currentDpr));
+      if (canvas.width !== cw || canvas.height !== ch) {
+        canvas.width = cw;
+        canvas.height = ch;
+        destroyFbo(halfFbo);
+        destroyFbo(quarterFbo);
+        destroyFbo(blurTmpFbo);
+        destroyFbo(blurOutFbo);
+        const hw = Math.max(1, cw >> 1);
+        const hh = Math.max(1, ch >> 1);
+        const qw = Math.max(1, hw >> 1);
+        const qh = Math.max(1, hh >> 1);
+        halfFbo = createTexFbo(hw, hh, false);
+        quarterFbo = createTexFbo(qw, qh, false);
+        blurTmpFbo = createTexFbo(qw, qh, false);
+        blurOutFbo = createTexFbo(qw, qh, false);
+      }
+    }
+
+    function initGL() {
+      gl = canvas.getContext("webgl2", {
+        alpha: false,
+        antialias: false,
+        depth: false,
+        stencil: false,
+        preserveDrawingBuffer: false,
+        powerPreference: "high-performance",
+      });
+      if (!gl) {
+        body.classList.add("no-webgl");
+        return false;
+      }
+
+      try {
+        progs.prep = createProgram(FULLSCREEN_VS, PREP_FS);
+        progs.layer = createProgram(FULLSCREEN_VS, LAYER_FS);
+        progs.copy = createProgram(FULLSCREEN_VS, COPY_FS);
+        progs.blur = createProgram(FULLSCREEN_VS, BLUR_FS);
+        progs.glass = createProgram(GLASS_VS, GLASS_FS);
+        progs.cube = createProgram(CUBE_VS, CUBE_FS);
+
+        quadBuf = gl.createBuffer();
+        gl.bindBuffer(gl.ARRAY_BUFFER, quadBuf);
+        gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+
+        // Pre-upload 40 spine uniforms once
+        gl.useProgram(progs.cube);
+        const dLoc = gl.getUniformLocation(progs.cube, "uSpineDir");
+        const lLoc = gl.getUniformLocation(progs.cube, "uSpineLen");
+        gl.uniform3fv(dLoc, spineDirs);
+        gl.uniform1fv(lLoc, spineLens);
+
+        resizeCanvas();
+        glReady = true;
+        return true;
+      } catch (err) {
+        console.error("WebGL init error:", err);
+        body.classList.add("no-webgl");
+        return false;
+      }
+    }
+
+    function prepareTextures(frontImg, backImg) {
+      if (!gl || !glReady) return;
+      const uploadRaw = (img) => {
+        const t = gl.createTexture();
+        gl.bindTexture(gl.TEXTURE_2D, t);
+        gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false);
+        gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, img);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+        return t;
+      };
+
+      const rawFront = uploadRaw(frontImg);
+      const rawBack = uploadRaw(backImg);
+
+      const prepOne = (srcTex, w, h, isBack) => {
+        const out = createTexFbo(w, h, true);
+        gl.bindFramebuffer(gl.FRAMEBUFFER, out.fbo);
+        gl.viewport(0, 0, w, h);
+        gl.disable(gl.BLEND);
+        gl.useProgram(progs.prep);
+        bindQuad(progs.prep);
+        gl.activeTexture(gl.TEXTURE0);
+        gl.bindTexture(gl.TEXTURE_2D, srcTex);
+        gl.uniform1i(gl.getUniformLocation(progs.prep, "uTex"), 0);
+        gl.uniform1i(gl.getUniformLocation(progs.prep, "uIsBack"), isBack);
+        gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+        gl.bindTexture(gl.TEXTURE_2D, out.tex);
+        gl.generateMipmap(gl.TEXTURE_2D);
+        gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+        return out;
+      };
+
+      const maxTexSize = gl.getParameter(gl.MAX_TEXTURE_SIZE) || 4096;
+      const fW = Math.min(2880, maxTexSize);
+      const fH = Math.round((fW * 2734) / 2880);
+      const bW = Math.min(2000, maxTexSize);
+      const bH = Math.round((bW * 1899) / 2000);
+
+      const pf = prepOne(rawFront, fW, fH, 0);
+      const pb = prepOne(rawBack, bW, bH, 1);
+
+      gl.deleteTexture(rawFront);
+      gl.deleteTexture(rawBack);
+      destroyFbo(frontTex);
+      destroyFbo(backTex);
+      frontTex = pf;
+      backTex = pb;
+
+      // Build 768x683 combined reflection texture with mipmaps
+      destroyFbo(reflTex);
+      reflTex = createTexFbo(768, 683, true);
+      gl.bindFramebuffer(gl.FRAMEBUFFER, reflTex.fbo);
+      gl.viewport(0, 0, 768, 683);
+      gl.useProgram(progs.copy);
+      bindQuad(progs.copy);
+      gl.activeTexture(gl.TEXTURE0);
+      gl.uniform1i(gl.getUniformLocation(progs.copy, "uTex"), 0);
+
+      gl.disable(gl.BLEND);
+      gl.bindTexture(gl.TEXTURE_2D, backTex.tex);
+      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+
+      gl.enable(gl.BLEND);
+      gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+      gl.bindTexture(gl.TEXTURE_2D, frontTex.tex);
+      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+
+      gl.bindTexture(gl.TEXTURE_2D, reflTex.tex);
+      gl.generateMipmap(gl.TEXTURE_2D);
+      gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+      gl.disable(gl.BLEND);
+
+      imagesLoaded = true;
+    }
+
+    function loadImg(url) {
+      return new Promise((resolve, reject) => {
+        const img = new Image();
+        img.crossOrigin = "anonymous";
+        img.decoding = "async";
+        img.onload = () => resolve(img);
+        img.onerror = (e) => reject(e);
+        img.src = url;
+      });
+    }
+
+    let cachedFrontImg = null;
+    let cachedBackImg = null;
+
+    canvas.addEventListener("webglcontextlost", (e) => {
+      e.preventDefault();
+      contextLost = true;
+      glReady = false;
+    });
+
+    canvas.addEventListener("webglcontextrestored", () => {
+      contextLost = false;
+      halfFbo = quarterFbo = blurTmpFbo = blurOutFbo = null;
+      frontTex = backTex = reflTex = null;
+      if (initGL() && cachedFrontImg && cachedBackImg) {
+        prepareTextures(cachedFrontImg, cachedBackImg);
+      }
+    });
+
+    /* -------------------------------------------------------------------------
+       Scroll Spring & Smooth Navigation
+       ------------------------------------------------------------------------- */
+    let scrollTarget = window.scrollY || 0;
+    let scrollSmooth = scrollTarget;
+    let scrollVel = 0;
+
+    let glide = null;
+    function stopGlide() {
+      glide = null;
+    }
+
+    function glideTo(targetY) {
+      const dest = clamp(targetY, 0, maxScroll);
+      if (reducedMotion) {
+        stopGlide();
+        window.scrollTo(0, dest);
+        scrollTarget = dest;
+        scrollSmooth = dest;
+        scrollVel = 0;
+        return;
+      }
+      const start = window.scrollY || 0;
+      const dist = Math.abs(dest - start);
+      if (dist < 1) return;
+      const dur = clamp(dist / 1100, 0.5, 2.2);
+      glide = { start, dest, t: 0, dur };
+    }
+
+    window.addEventListener("wheel", stopGlide, { passive: true });
+    window.addEventListener("touchstart", stopGlide, { passive: true });
+    window.addEventListener("keydown", (e) => {
+      if (["ArrowDown", "ArrowUp", "PageDown", "PageUp", "Home", "End", " "].includes(e.key)) {
+        stopGlide();
+      }
+      if (e.key === "Escape" && header.classList.contains("menu-open")) {
+        closeMenu();
+      }
+    });
+
+    window.addEventListener("scroll", () => {
+      scrollTarget = window.scrollY || 0;
+      if (!isWide) {
+        header.classList.toggle("scrolled", scrollTarget > 40);
+      }
+      updateScrollbar();
+    }, { passive: true });
+
+    // Custom scrollbar
+    let sbDragging = false;
+    let sbDragOffset = 0;
+
+    function updateScrollbar() {
+      const hasOverflow = maxScroll > 2;
+      scrollbar.classList.toggle("visible", hasOverflow);
+      if (!hasOverflow) return;
+      const trackH = Math.max(1, vh - 8);
+      const ratio = vh / (maxScroll + vh);
+      const thumbH = Math.max(44, Math.round(trackH * ratio));
+      const p = clamp((window.scrollY || 0) / maxScroll, 0, 1);
+      const y = p * (trackH - thumbH);
+      scrollbarThumb.style.height = `${thumbH}px`;
+      scrollbarThumb.style.transform = `translate3d(0, ${y}px, 0)`;
+    }
+
+    scrollbar.addEventListener("mousedown", (e) => {
+      if (e.button !== 0) return;
+      e.preventDefault();
+      stopGlide();
+      const rect = scrollbar.getBoundingClientRect();
+      const thumbRect = scrollbarThumb.getBoundingClientRect();
+      if (e.target === scrollbarThumb) {
+        sbDragging = true;
+        sbDragOffset = e.clientY - thumbRect.top;
+        scrollbar.classList.add("dragging");
+      } else {
+        const trackH = Math.max(1, rect.height - thumbRect.height);
+        const frac = clamp((e.clientY - rect.top - thumbRect.height * 0.5) / trackH, 0, 1);
+        glideTo(frac * maxScroll);
+      }
+    });
+
+    window.addEventListener("mousemove", (e) => {
+      if (!sbDragging) return;
+      const rect = scrollbar.getBoundingClientRect();
+      const thumbH = scrollbarThumb.getBoundingClientRect().height;
+      const trackH = Math.max(1, rect.height - thumbH);
+      const frac = clamp((e.clientY - rect.top - sbDragOffset) / trackH, 0, 1);
+      window.scrollTo(0, frac * maxScroll);
+    });
+
+    window.addEventListener("mouseup", () => {
+      if (!sbDragging) return;
+      sbDragging = false;
+      scrollbar.classList.remove("dragging");
+    });
+
+    // Header mobile menu
+    function closeMenu() {
+      header.classList.remove("menu-open");
+      mobileMenu.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+    }
+
+    menuToggle.addEventListener("click", () => {
+      const open = !header.classList.contains("menu-open");
+      header.classList.toggle("menu-open", open);
+      mobileMenu.classList.toggle("open", open);
+      menuToggle.setAttribute("aria-expanded", String(open));
+    });
+
+    // In-page navigation links
+    document.querySelectorAll("[data-goto]").forEach((link) => {
+      link.addEventListener("click", (e) => {
+        e.preventDefault();
+        const dest = link.getAttribute("data-goto");
+        closeMenu();
+        if (dest === "hero") {
+          glideTo(0);
+        } else {
+          if (isWide) {
+            glideTo(maxScroll);
+          } else {
+            const top = labSection.getBoundingClientRect().top + (window.scrollY || 0);
+            glideTo(top);
+          }
+        }
+      });
+    });
+
+    /* -------------------------------------------------------------------------
+       Entrance & Scroll-Reveal Timelines
+       ------------------------------------------------------------------------- */
+    let introStarted = false;
+    let introTime = reducedMotion ? 10 : 0;
+    let tumbleClock = 0;
+    let logoOffset = 0;
+
+    // Lab progress trackers (0..1)
+    const labProg = {
+      label: reducedMotion ? 1 : 0,
+      line0: reducedMotion ? 1 : 0,
+      line1: reducedMotion ? 1 : 0,
+      card0: reducedMotion ? 1 : 0,
+      card1: reducedMotion ? 1 : 0,
+      card2: reducedMotion ? 1 : 0,
+      cta: reducedMotion ? 1 : 0,
+    };
+
+    // Flow-mode seen flags
+    const flowSeen = {
+      heroPanel1: reducedMotion,
+      heroPanel2: reducedMotion,
+      customer: reducedMotion,
+      labLabel: reducedMotion,
+      labHead: reducedMotion,
+      labCard0: reducedMotion,
+      labCard1: reducedMotion,
+      labCard2: reducedMotion,
+      labCta: reducedMotion,
+    };
+    const flowClock = {
+      heroPanel1: reducedMotion ? 10 : 0,
+      heroPanel2: reducedMotion ? 10 : 0,
+      customer: reducedMotion ? 10 : 0,
+      labLabel: reducedMotion ? 10 : 0,
+      labHead: reducedMotion ? 10 : 0,
+      labCard0: reducedMotion ? 10 : 0,
+      labCard1: reducedMotion ? 10 : 0,
+      labCard2: reducedMotion ? 10 : 0,
+      labCta: reducedMotion ? 10 : 0,
+    };
+
+    function applyButtonMorph(btn, labelEl, t) {
+      const k = out3(t);
+      const sx = lerp(0.10, 1, k);
+      const sy = lerp(0.14, 1, k);
+      btn.style.opacity = t <= 0 ? "0" : "1";
+      btn.style.transform = k >= 0.999 ? "none" : `scale(${sx.toFixed(4)}, ${sy.toFixed(4)})`;
+      labelEl.style.opacity = t > 0.7 ? String(clamp((t - 0.7) / 0.3, 0, 1)) : "0";
+      const arrow = btn.querySelector("svg");
+      if (arrow) arrow.style.opacity = labelEl.style.opacity;
+    }
+
+    function stepTrack(val, active, dur, dt) {
+      if (reducedMotion) return 1;
+      if (active) return Math.min(1, val + dt / dur);
+      return Math.max(0, val - (dt * 1.5) / dur);
+    }
+
+    function renderGlassQuad(fboObj, rect, dx, dy, scale, opacity, radiusPx, brightness, addBias) {
+      if (!rect || opacity <= 0.005 || scale <= 0.01) return;
+      const w = rect.width * scale;
+      const h = rect.height * scale;
+      const cx = rect.left + rect.width * 0.5 + dx;
+      const cy = rect.top + rect.height * 0.5 + dy;
+      const rx = cx - w * 0.5;
+      const ry = cy - h * 0.5;
+
+      gl.uniform4f(gl.getUniformLocation(progs.glass, "uRect"), rx, ry, w, h);
+      gl.uniform2f(gl.getUniformLocation(progs.glass, "uViewport"), vw, vh);
+      gl.uniform2f(gl.getUniformLocation(progs.glass, "uSize"), w, h);
+      gl.uniform1f(gl.getUniformLocation(progs.glass, "uRadius"), radiusPx * scale);
+      gl.uniform1f(gl.getUniformLocation(progs.glass, "uBrightness"), brightness);
+      gl.uniform1f(gl.getUniformLocation(progs.glass, "uAdd"), addBias);
+      gl.uniform1f(gl.getUniformLocation(progs.glass, "uOpacity"), opacity);
+      gl.activeTexture(gl.TEXTURE0);
+      gl.bindTexture(gl.TEXTURE_2D, fboObj.tex);
+      gl.uniform1i(gl.getUniformLocation(progs.glass, "uBlurTex"), 0);
+      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    }
+
+    function applyDOMAndGlass(dt, p, realScrollY, cubeSizePx, glassStates) {
+      if (introStarted && !reducedMotion) {
+        introTime += dt;
+      }
+
+      // Header entrance
+      const hT = clamp(introTime / 0.28, 0, 1);
+      const hK = out3(hT);
+      header.style.opacity = reducedMotion ? "1" : String(hK);
+      header.style.transform = hK >= 0.999 ? "none" : `translate3d(0, ${(-45 * (1 - hK)).toFixed(2)}px, 0)`;
+
+      // Hero label
+      const hlT = clamp((introTime - 0.30) / 0.50, 0, 1);
+      heroLabel.style.opacity = reducedMotion ? "1" : String(soft(hlT));
+
+      // Hero headline lines
+      const hStarts = [0.08, 0.135, 0.19];
+      const hDurs = [0.42, 0.49, 0.56];
+      heroLines.forEach((ln, i) => {
+        const t = clamp((introTime - hStarts[i]) / hDurs[i], 0, 1);
+        const k = out4(t);
+        ln.style.opacity = reducedMotion ? "1" : String(k);
+        ln.style.transform = k >= 0.999 ? "none" : `translate3d(${(0.24 * (1 - k)).toFixed(4)}em, 0, 0)`;
+      });
+
+      // Hero copy lines
+      [0.65, 0.73, 0.81].forEach((st, i) => {
+        const t = clamp((introTime - st) / 0.35, 0, 1);
+        heroCopyLines[i].style.opacity = reducedMotion ? "1" : String(soft(t));
+      });
+
+      // Hero button
+      applyButtonMorph(heroCta, heroCtaLabel, reducedMotion ? 1 : clamp((introTime - 1.25) / 0.32, 0, 1));
+
+      // Logo strip scroll (46 u/s wide, 40 px/s flow)
+      if (!reducedMotion && logoLoopW > 1) {
+        const speed = isWide ? 46 * uUnit : 40;
+        logoOffset = (logoOffset + speed * dt) % logoLoopW;
+        logoTrack.style.transform = `translate3d(${(-logoOffset).toFixed(2)}px, 0, 0)`;
+      } else {
+        logoTrack.style.transform = "none";
+      }
+
+      // Check flow visibility triggers once
+      if (!isWide && !reducedMotion) {
+        const trig = vh * 0.9;
+        const seen = (el, key) => {
+          if (!flowSeen[key] && el.getBoundingClientRect().top < trig) flowSeen[key] = true;
+          if (flowSeen[key]) flowClock[key] += dt;
+        };
+        seen(panel1, "heroPanel1");
+        seen(panel2, "heroPanel2");
+        seen(customerLine, "customer");
+        seen(labLabel, "labLabel");
+        seen(labLines[0], "labHead");
+        seen(labCards[0], "labCard0");
+        seen(labCards[1], "labCard1");
+        seen(labCards[2], "labCard2");
+        seen(labCta, "labCta");
+      }
+
+      // Panel 1 & Panel 2 entrances
+      const p1Time = isWide ? introTime - 0.95 : flowClock.heroPanel1;
+      const p2Time = isWide ? introTime - 1.45 : flowClock.heroPanel2;
+      const p1K = out3(clamp(p1Time / 0.30, 0, 1));
+      const p2K = out3(clamp(p2Time / 0.30, 0, 1));
+      const p1Scale = lerp(0.42, 1, p1K);
+      const p2Scale = lerp(0.42, 1, p2K);
+      const p1Op = clamp(p1Time / 0.14, 0, 1);
+      const p2Op = clamp(p2Time / 0.14, 0, 1);
+
+      panel1.style.opacity = reducedMotion ? "1" : String(p1Op);
+      panel1.style.transform = p1Scale >= 0.999 ? "none" : `scale(${p1Scale.toFixed(4)})`;
+      panel2.style.opacity = reducedMotion ? "1" : String(p2Op);
+      panel2.style.transform = p2Scale >= 0.999 ? "none" : `scale(${p2Scale.toFixed(4)})`;
+
+      // Panel titles
+      const t1K = out3(clamp((isWide ? introTime - 1.28 : flowClock.heroPanel1 - 0.33) / 0.24, 0, 1));
+      const t2K = out3(clamp((isWide ? introTime - 1.76 : flowClock.heroPanel2 - 0.31) / 0.24, 0, 1));
+      panel1Title.style.opacity = reducedMotion ? "1" : String(t1K);
+      panel1Title.style.transform = t1K >= 0.999 ? "none" : `translate3d(0, ${(110 * (1 - t1K)).toFixed(2)}%, 0)`;
+      panel2Title.style.opacity = reducedMotion ? "1" : String(t2K);
+      panel2Title.style.transform = t2K >= 0.999 ? "none" : `translate3d(0, ${(110 * (1 - t2K)).toFixed(2)}%, 0)`;
+
+      // Panel stats
+      panel1Stats.style.opacity = reducedMotion ? "1" : String(soft(clamp((isWide ? introTime - 1.38 : flowClock.heroPanel1 - 0.43) / 0.22, 0, 1)));
+      panel2Stats.style.opacity = reducedMotion ? "1" : String(soft(clamp((isWide ? introTime - 1.84 : flowClock.heroPanel2 - 0.39) / 0.22, 0, 1)));
+
+      // Rule segments
+      const r1K = out3(clamp((isWide ? introTime - 1.40 : flowClock.heroPanel1 - 0.45) / 0.28, 0, 1));
+      const r2K = out3(clamp((isWide ? introTime - 1.45 : flowClock.heroPanel1 - 0.50) / 0.28, 0, 1));
+      ruleSeg1.style.opacity = r1K > 0 ? "1" : "0";
+      ruleSeg1.style.transform = `scaleX(${r1K.toFixed(4)})`;
+      ruleSeg2.style.opacity = r2K > 0 ? "1" : "0";
+      ruleSeg2.style.transform = `scaleX(${r2K.toFixed(4)})`;
+
+      // Bars 1..6
+      const barDelays = [0.12, 0.00, 0.02, 0.10, 0.00, 0.15];
+      bars.forEach((b, i) => {
+        const baseT = isWide ? introTime - 1.46 - barDelays[i] : flowClock.heroPanel1 - 0.51 - barDelays[i];
+        const bk = out3(clamp(baseT / 0.34, 0, 1));
+        b.style.opacity = bk > 0 ? "1" : "0";
+        b.style.transform = `scaleY(${bk.toFixed(4)})`;
+      });
+
+      // Dot rows
+      dotRows.forEach((row, i) => {
+        const baseT = isWide ? introTime - 1.86 - i * 0.04 : flowClock.heroPanel2 - 0.41 - i * 0.04;
+        row.style.opacity = reducedMotion ? "1" : String(soft(clamp(baseT / 0.16, 0, 1)));
+      });
+
+      // Customer line & logo strip
+      const cBase = isWide ? introTime - 2.10 : flowClock.customer;
+      const lBase = isWide ? introTime - 2.20 : flowClock.customer - 0.10;
+      customerLine.style.opacity = reducedMotion ? "1" : String(soft(clamp(cBase / 0.50, 0, 1)));
+      logoStrip.style.opacity = reducedMotion ? "1" : String(soft(clamp(lBase / 0.70, 0, 1)));
+
+      // Wide Hero Scroll Lift & Fade (p = 0 -> 0.115)
+      let heroLiftY = 0;
+      let heroFade = 1;
+      if (isWide) {
+        const outT = smoothstep(0, 0.115, p);
+        heroLiftY = -118 * uUnit * outT;
+        heroFade = 1 - outT;
+        heroSection.style.transform = outT <= 0.001 ? "none" : `translate3d(0, ${heroLiftY.toFixed(2)}px, 0)`;
+        heroSection.style.opacity = heroFade.toFixed(4);
+        heroSection.style.visibility = heroFade <= 0.001 ? "hidden" : "visible";
+        heroCta.style.pointerEvents = heroFade <= 0.05 ? "none" : "auto";
+      } else {
+        heroSection.style.transform = "none";
+        heroSection.style.opacity = "1";
+        heroSection.style.visibility = "visible";
+        heroCta.style.pointerEvents = "auto";
+      }
+
+      // Lab reveals
+      if (isWide) {
+        labProg.label = stepTrack(labProg.label, p >= 0.385, 0.45, dt);
+        labProg.line0 = stepTrack(labProg.line0, p >= 0.40, 0.45, dt);
+        labProg.line1 = stepTrack(labProg.line1, p >= 0.412, 0.53, dt);
+        labProg.card0 = stepTrack(labProg.card0, p >= 0.575, 0.55, dt);
+        labProg.card1 = stepTrack(labProg.card1, p >= 0.65 && labProg.card0 >= 0.3, 0.55, dt);
+        labProg.card2 = stepTrack(labProg.card2, p >= 0.74 && labProg.card1 >= 0.3, 0.55, dt);
+        labProg.cta = stepTrack(labProg.cta, p >= 0.83, 0.34, dt);
+      } else {
+        labProg.label = clamp(flowClock.labLabel / 0.45, 0, 1);
+        labProg.line0 = clamp(flowClock.labHead / 0.45, 0, 1);
+        labProg.line1 = clamp((flowClock.labHead - 0.06) / 0.53, 0, 1);
+        labProg.card0 = clamp(flowClock.labCard0 / 0.55, 0, 1);
+        labProg.card1 = clamp(flowClock.labCard1 / 0.55, 0, 1);
+        labProg.card2 = clamp(flowClock.labCard2 / 0.55, 0, 1);
+        labProg.cta = clamp(flowClock.labCta / 0.34, 0, 1);
+      }
+
+      const lOp = reducedMotion ? 1 : soft(labProg.label);
+      labLabel.style.opacity = String(lOp);
+      labSection.style.visibility = isWide && p < 0.35 && lOp <= 0.001 && labProg.line0 <= 0.001 ? "hidden" : "visible";
+
+      [labProg.line0, labProg.line1].forEach((val, i) => {
+        const k = reducedMotion ? 1 : out4(val);
+        labLines[i].style.opacity = String(k);
+        labLines[i].style.transform = k >= 0.999 ? "none" : `translate3d(${(0.24 * (1 - k)).toFixed(4)}em, 0, 0)`;
+      });
+
+      const riseDist = isWide ? 78 * uUnit : 56;
+      const cardProgs = [labProg.card0, labProg.card1, labProg.card2];
+      const cardDys = [0, 0, 0];
+      const cardOps = [1, 1, 1];
+      labCards.forEach((card, i) => {
+        const k = reducedMotion ? 1 : out3(cardProgs[i]);
+        const dy = riseDist * (1 - k);
+        cardDys[i] = dy;
+        cardOps[i] = k;
+        card.style.opacity = String(k);
+        card.style.transform = k >= 0.999 ? "none" : `translate3d(0, ${dy.toFixed(2)}px, 0)`;
+      });
+
+      applyButtonMorph(labCta, labCtaLabel, reducedMotion ? 1 : labProg.cta);
+
+      glassStates.panel1 = { dx: 0, dy: heroLiftY, scale: p1Scale, opacity: heroFade * p1Op };
+      glassStates.panel2 = { dx: 0, dy: heroLiftY, scale: p2Scale, opacity: heroFade * p2Op };
+      glassStates.labLabel = { dx: 0, dy: 0, scale: 1, opacity: lOp };
+      glassStates.labCards = [
+        { dx: 0, dy: cardDys[0], scale: 1, opacity: cardOps[0] },
+        { dx: 0, dy: cardDys[1], scale: 1, opacity: cardOps[1] },
+        { dx: 0, dy: cardDys[2], scale: 1, opacity: cardOps[2] },
+      ];
+    }
+
+    /* -------------------------------------------------------------------------
+       Main Render Loop
+       ------------------------------------------------------------------------- */
+    let lastTs = performance.now();
+    const glassStates = {
+      panel1: { dx: 0, dy: 0, scale: 1, opacity: 1 },
+      panel2: { dx: 0, dy: 0, scale: 1, opacity: 1 },
+      labLabel: { dx: 0, dy: 0, scale: 1, opacity: 1 },
+      labCards: [
+        { dx: 0, dy: 0, scale: 1, opacity: 1 },
+        { dx: 0, dy: 0, scale: 1, opacity: 1 },
+        { dx: 0, dy: 0, scale: 1, opacity: 1 },
+      ],
+    };
+
+    function renderFrame(ts) {
+      const rawDt = (ts - lastTs) * 0.001;
+      lastTs = ts;
+      const dt = clamp(rawDt, 0, 0.05);
+
+      // Glide animation
+      if (glide) {
+        glide.t += dt;
+        const u = clamp(glide.t / glide.dur, 0, 1);
+        const ease = u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2;
+        const y = lerp(glide.start, glide.dest, ease);
+        window.scrollTo(0, y);
+        scrollTarget = y;
+        if (u >= 1) glide = null;
+      }
+
+      // Critically damped spring for smoothed scroll
+      if (reducedMotion) {
+        scrollSmooth = scrollTarget;
+        scrollVel = 0;
+      } else {
+        const x = scrollSmooth - scrollTarget;
+        const j = (scrollVel + 21 * x) * dt;
+        const e = Math.exp(-21 * dt);
+        scrollSmooth = scrollTarget + (x + j) * e;
+        scrollVel = (scrollVel - 21 * j) * e;
+        if (Math.abs(scrollSmooth - scrollTarget) < 0.1 && Math.abs(scrollVel) < 4) {
+          scrollSmooth = scrollTarget;
+          scrollVel = 0;
+        }
+      }
+
+      const realScrollY = window.scrollY || 0;
+      const pSmooth = clamp(scrollSmooth / maxScroll, 0, 1);
+      const pReal = clamp(realScrollY / maxScroll, 0, 1);
+
+      // Scene parameters
+      const panVal = curvePan(pSmooth);
+      const pushVal = isWide ? curvePush(pSmooth) : 0;
+
+      let cubeX = vw * 0.5;
+      let cubeY = vh * 0.68;
+      let cubeSize = 207 * uUnit;
+      let tumbleAmt = 1;
+
+      if (isWide) {
+        cubeSize = 207 * uUnit * curveCubeSize(pSmooth);
+        tumbleAmt = reducedMotion ? 0 : curveTumble(pSmooth);
+        cubeX = vw * 0.5 + 2 * uUnit + 18 * uUnit * pushVal;
+        cubeY = vh * curveCubeY(pSmooth);
+      } else {
+        // Flow mode: lock cube strictly to REAL scroll position so it never slides against text
+        const viewMidDoc = realScrollY + vh * 0.5;
+        const dHero = Math.abs(slotMetrics.heroCenterDocY - viewMidDoc);
+        const dLab = Math.abs(slotMetrics.labCenterDocY - viewMidDoc);
+        const useLab = dLab < dHero;
+        const slotY = useLab ? slotMetrics.labCenterDocY : slotMetrics.heroCenterDocY;
+        const slotH = useLab ? slotMetrics.labH : slotMetrics.heroH;
+        cubeX = vw * 0.5;
+        cubeY = slotY - realScrollY;
+        cubeSize = Math.min(slotH * 0.60, vw * 0.47) * (useLab ? 1.1 : 1.0);
+        tumbleAmt = reducedMotion ? 0 : 1;
+      }
+
+      // Advance tumble clock
+      if (!reducedMotion) {
+        tumbleClock += dt * tumbleAmt;
+      }
+
+      const rawYaw = tumbleYaw(tumbleClock);
+      const rawPitch = tumblePitch(tumbleClock);
+      const rawRoll = tumbleRoll(tumbleClock);
+      const rawFloat = tumbleHeight(tumbleClock);
+
+      const lockYaw = Math.round((rawYaw - 23) / 90) * 90 + 23;
+      const tBlend = soft(tumbleAmt);
+      const yaw = (reducedMotion ? 23 : lerp(lockYaw, rawYaw, tBlend)) + 8 * pushVal;
+      const pitch = reducedMotion ? 0 : lerp(0, rawPitch, tBlend);
+      const roll = reducedMotion ? 0 : lerp(0, rawRoll, tBlend);
+
+      const floatScale = isWide ? (1 - 0.9 * smoothstep(0.46, 0.56, pSmooth)) : 0.25;
+      const floatPx = reducedMotion ? 0 : rawFloat * vh * floatScale * tBlend;
+      const finalCubeY = cubeY + floatPx;
+
+      // Update DOM & compute glass transforms
+      applyDOMAndGlass(dt, pSmooth, realScrollY, cubeSize, glassStates);
+
+      // Draw WebGL 2 scene
+      if (gl && glReady && !contextLost && imagesLoaded) {
+        const frameStart = performance.now();
+        const cw = canvas.width;
+        const ch = canvas.height;
+        const kScale = Math.max(vw / 1600, vh / 878) * 1.002;
+        const maxPan = Math.max(0, 1519 * kScale - vh);
+        const centerCol = isWide ? 800 : lerp(712, 790, clamp((vw - 390) / 500, 0, 1));
+        const zFront = 1 + 0.11 * pushVal;
+        const zBack = 1 + 0.03 * pushVal;
+
+        gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+        gl.viewport(0, 0, cw, ch);
+        gl.clearColor(0.165, 0.078, 0.051, 1.0);
+        gl.clear(gl.COLOR_BUFFER_BIT);
+
+        // 1. Back canyon layer
+        gl.disable(gl.BLEND);
+        gl.useProgram(progs.layer);
+        bindQuad(progs.layer);
+        gl.activeTexture(gl.TEXTURE0);
+        gl.bindTexture(gl.TEXTURE_2D, backTex.tex);
+        gl.uniform1i(gl.getUniformLocation(progs.layer, "uTex"), 0);
+        gl.uniform2f(gl.getUniformLocation(progs.layer, "uRes"), vw, vh);
+        gl.uniform1f(gl.getUniformLocation(progs.layer, "uScale"), kScale);
+        gl.uniform1f(gl.getUniformLocation(progs.layer, "uCenterCol"), centerCol);
+        gl.uniform1f(gl.getUniformLocation(progs.layer, "uPanOffset"), panVal * maxPan * 0.98);
+        gl.uniform1f(gl.getUniformLocation(progs.layer, "uZoom"), zBack);
+        gl.uniform1i(gl.getUniformLocation(progs.layer, "uFlipTop"), 1);
+        gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+
+        // 2. Front canyon layer
+        gl.enable(gl.BLEND);
+        gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+        gl.bindTexture(gl.TEXTURE_2D, frontTex.tex);
+        gl.uniform1f(gl.getUniformLocation(progs.layer, "uPanOffset"), panVal * maxPan);
+        gl.uniform1f(gl.getUniformLocation(progs.layer, "uZoom"), zFront);
+        gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+
+        // 3. Ray-traced amber glass cube (only in bounding quad)
+        const quadHalf = cubeSize * (tumbleAmt > 0.05 ? 0.78 : 0.64);
+        if (finalCubeY + quadHalf > -10 && finalCubeY - quadHalf < vh + 10) {
+          const rotMat = buildCubeMatrix(yaw, pitch, roll);
+          const invRotMat = new Float32Array([
+            rotMat[0], rotMat[3], rotMat[6],
+            rotMat[1], rotMat[4], rotMat[7],
+            rotMat[2], rotMat[5], rotMat[8],
+          ]);
+
+          const cubeImgU = (centerCol + (cubeX - 0.5 * vw) / kScale) / 1600;
+          const cubeImgV = ((finalCubeY + panVal * maxPan) / kScale) / 1519;
+          const samples = (isWide && cubeSize > 232 * uUnit) ? Math.min(maxRays, 2) : maxRays;
+          const pixelSize = 1 / Math.max(1, cubeSize * currentDpr);
+
+          gl.useProgram(progs.cube);
+          bindQuad(progs.cube);
+          gl.uniform2f(gl.getUniformLocation(progs.cube, "uCenter"), cubeX, finalCubeY);
+          gl.uniform1f(gl.getUniformLocation(progs.cube, "uQuadHalf"), quadHalf);
+          gl.uniform2f(gl.getUniformLocation(progs.cube, "uViewport"), vw, vh);
+          gl.uniform1f(gl.getUniformLocation(progs.cube, "uQuadToCube"), quadHalf / Math.max(1, cubeSize));
+          gl.uniform2f(gl.getUniformLocation(progs.cube, "uCubeEnvUv"), clamp(cubeImgU, 0, 1), clamp(cubeImgV, 0, 1));
+          gl.uniformMatrix3fv(gl.getUniformLocation(progs.cube, "uRot"), false, rotMat);
+          gl.uniformMatrix3fv(gl.getUniformLocation(progs.cube, "uInvRot"), false, invRotMat);
+          gl.uniform1i(gl.getUniformLocation(progs.cube, "uSamples"), samples);
+          gl.uniform1f(gl.getUniformLocation(progs.cube, "uPixelSize"), pixelSize);
+          gl.activeTexture(gl.TEXTURE0);
+          gl.bindTexture(gl.TEXTURE_2D, reflTex.tex);
+          gl.uniform1i(gl.getUniformLocation(progs.cube, "uReflTex"), 0);
+          gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+        }
+
+        // 4. Frosted glass cards in wide mode only
+        if (isWide && halfFbo && quarterFbo && blurTmpFbo && blurOutFbo) {
+          const anyGlass =
+            glassStates.panel1.opacity > 0.005 ||
+            glassStates.panel2.opacity > 0.005 ||
+            glassStates.labLabel.opacity > 0.005 ||
+            glassStates.labCards.some((g) => g.opacity > 0.005);
+
+          if (anyGlass) {
+            gl.disable(gl.BLEND);
+            // Blit canvas -> halfFbo
+            gl.bindFramebuffer(gl.READ_FRAMEBUFFER, null);
+            gl.bindFramebuffer(gl.DRAW_FRAMEBUFFER, halfFbo.fbo);
+            gl.blitFramebuffer(0, 0, cw, ch, 0, 0, halfFbo.w, halfFbo.h, gl.COLOR_BUFFER_BIT, gl.LINEAR);
+
+            // Downsample half -> quarter (raw unblurred copy for lab label)
+            gl.bindFramebuffer(gl.READ_FRAMEBUFFER, halfFbo.fbo);
+            gl.bindFramebuffer(gl.DRAW_FRAMEBUFFER, quarterFbo.fbo);
+            gl.blitFramebuffer(0, 0, halfFbo.w, halfFbo.h, 0, 0, quarterFbo.w, quarterFbo.h, gl.COLOR_BUFFER_BIT, gl.LINEAR);
+
+            // Separable Gaussian blur sigma = 24 u on screen -> quarter-res sigma
+            const sigmaQ = Math.max(0.5, (24 * uUnit * currentDpr) * (quarterFbo.w / cw));
+            gl.useProgram(progs.blur);
+            bindQuad(progs.blur);
+            gl.uniform1f(gl.getUniformLocation(progs.blur, "uSigma"), sigmaQ);
+            gl.uniform1i(gl.getUniformLocation(progs.blur, "uTex"), 0);
+            gl.activeTexture(gl.TEXTURE0);
+
+            // Pass 1: horizontal
+            gl.bindFramebuffer(gl.FRAMEBUFFER, blurTmpFbo.fbo);
+            gl.viewport(0, 0, blurTmpFbo.w, blurTmpFbo.h);
+            gl.bindTexture(gl.TEXTURE_2D, quarterFbo.tex);
+            gl.uniform2f(gl.getUniformLocation(progs.blur, "uDir"), 1 / quarterFbo.w, 0);
+            gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+
+            // Pass 2: vertical
+            gl.bindFramebuffer(gl.FRAMEBUFFER, blurOutFbo.fbo);
+            gl.viewport(0, 0, blurOutFbo.w, blurOutFbo.h);
+            gl.bindTexture(gl.TEXTURE_2D, blurTmpFbo.tex);
+            gl.uniform2f(gl.getUniformLocation(progs.blur, "uDir"), 0, 1 / quarterFbo.h);
+            gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+
+            // Composite glass quads onto main screen
+            gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+            gl.viewport(0, 0, cw, ch);
+            gl.enable(gl.BLEND);
+            gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+            gl.useProgram(progs.glass);
+            bindQuad(progs.glass);
+
+            // Hero stat panels: brightness x 0.90
+            renderGlassQuad(blurOutFbo, baseGlassRects.panel1, glassStates.panel1.dx, glassStates.panel1.dy, glassStates.panel1.scale, glassStates.panel1.opacity, 3, 0.90, 0.0);
+            renderGlassQuad(blurOutFbo, baseGlassRects.panel2, glassStates.panel2.dx, glassStates.panel2.dy, glassStates.panel2.scale, glassStates.panel2.opacity, 3, 0.90, 0.0);
+
+            // Lab label: unblurred quarter copy x 0.74 + 0.014
+            renderGlassQuad(quarterFbo, baseGlassRects.labLabel, glassStates.labLabel.dx, glassStates.labLabel.dy, glassStates.labLabel.scale, glassStates.labLabel.opacity, 2, 0.74, 0.014);
+
+            // Lab cards: brightness x 0.84
+            for (let i = 0; i < 3; i++) {
+              renderGlassQuad(blurOutFbo, baseGlassRects.labCards[i], glassStates.labCards[i].dx, glassStates.labCards[i].dy, glassStates.labCards[i].scale, glassStates.labCards[i].opacity, 3, 0.84, 0.0);
+            }
+          }
+        }
+
+        // Dynamic quality governor (Section 12)
+        const frameMs = performance.now() - frameStart;
+        slowFrameAvg = slowFrameAvg * 0.94 + frameMs * 0.06;
+        if (slowFrameAvg > 22.5 && ts > 3500) {
+          if (maxRays > 2) {
+            maxRays = 2;
+            slowFrameAvg = 14;
+          } else if (maxRays > 1) {
+            maxRays = 1;
+            slowFrameAvg = 14;
+          } else if (currentDpr > 1.0) {
+            currentDpr = Math.max(1.0, currentDpr - 0.25);
+            resizeCanvas();
+            slowFrameAvg = 14;
+          }
+        }
+      }
+
+      if (!reducedMotion || glide) {
+        requestAnimationFrame(renderFrame);
+      } else {
+        // Still re-render on scroll/resize in reduced motion mode
+        rafPending = false;
+      }
+    }
+
+    let rafPending = false;
+    function scheduleFrame() {
+      if (reducedMotion && !rafPending) {
+        rafPending = true;
+        requestAnimationFrame(renderFrame);
+      }
+    }
+
+    if (reducedMotion) {
+      window.addEventListener("scroll", scheduleFrame, { passive: true });
+    }
+
+    window.addEventListener("resize", () => {
+      computeLayout(false);
+      scheduleFrame();
+    });
+
+    /* -------------------------------------------------------------------------
+       Boot Sequence: compile shaders while images & fonts load
+       ------------------------------------------------------------------------- */
+    computeLayout(true);
+    const glOk = initGL();
+
+    const imgsPromise = Promise.all([loadImg(FRONT_IMG_URL), loadImg(BACK_IMG_URL)])
+      .then(([fImg, bImg]) => {
+        cachedFrontImg = fImg;
+        cachedBackImg = bImg;
+        if (glOk) prepareTextures(fImg, bImg);
+      })
+      .catch(() => {
+        body.classList.add("no-webgl");
+      });
+
+    const fontsPromise = document.fonts ? document.fonts.ready : Promise.resolve();
+    const safetyTimeout = new Promise((r) => setTimeout(r, 6000));
+
+    Promise.race([Promise.all([imgsPromise, fontsPromise]), safetyTimeout]).then(() => {
+      assetsReady = true;
+      computeLayout(true);
+      body.classList.remove("intro");
+      if (reducedMotion) {
+        introStarted = true;
+        introTime = 10;
+        scheduleFrame();
+      } else {
+        // Clock starts 250ms after first picture is drawn
+        requestAnimationFrame(renderFrame);
+        setTimeout(() => {
+          introStarted = true;
+        }, 250);
+      }
+    });
+  </script>
+</body>
+</html>
